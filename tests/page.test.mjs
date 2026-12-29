@@ -44,7 +44,7 @@ test('language button flips all copy to Chinese and back', () => {
   assert.deepEqual(seen(), ['繁中', 'one', 'two']);
 });
 
-function visit({ storage = {}, dnt, beacon = true, brokenStorage = false, width = 1200 } = {}) {
+function visit({ storage = {}, dnt, beacon = true, brokenStorage = false, width = 1200, uuid = true } = {}) {
   const ls = new Map(Object.entries(storage));
   const on = {};
   const beacons = [], fetches = [], timers = new Set();
@@ -52,7 +52,7 @@ function visit({ storage = {}, dnt, beacon = true, brokenStorage = false, width 
   const guard = (fn) => (...a) => { if (brokenStorage) throw new Error('storage blocked'); return fn(...a); };
   const document = { documentElement: { lang: 'en' }, visibilityState: 'visible', addEventListener: listen };
   const window = {
-    innerWidth: width, crypto, addEventListener: listen,
+    innerWidth: width, crypto: uuid ? crypto : undefined, addEventListener: listen,
     localStorage: {
       getItem: guard((k) => ls.get(k) ?? null),
       setItem: guard((k, v) => { ls.set(k, String(v)); }),
@@ -62,10 +62,10 @@ function visit({ storage = {}, dnt, beacon = true, brokenStorage = false, width 
   const ctx = {
     window, document, crypto, URL,
     location: { pathname: '/', host: 'openmetaphysics.dawnstudio.app', href: 'https://openmetaphysics.dawnstudio.app/' },
-    navigator: { doNotTrack: dnt, sendBeacon: (url, blob) => { if (beacon) beacons.push({ url, body: blob.text }); return beacon; } },
+    navigator: { doNotTrack: dnt, sendBeacon: (url, blob) => { if (beacon === 'throws') throw new Error('beacon blocked'); if (beacon) beacons.push({ url, body: blob.text }); return beacon; } },
     Blob: class { constructor(parts) { this.text = parts.join(''); } },
     fetch: async (url, opts) => { fetches.push({ url, body: opts.body }); },
-    setInterval: (fn) => { timers.add(fn); return fn; },
+    setInterval: (fn, ms) => { fn.ms = ms; timers.add(fn); return fn; },
     clearInterval: (fn) => timers.delete(fn),
   };
   // In a browser a global and a window property are the same thing.
@@ -192,4 +192,41 @@ test('blocked localStorage does not break the page', () => {
   const v = visit({ brokenStorage: true });
   v.DA.flush();
   assert.deepEqual(v.names(), ['session_start', 'pageview']);
+});
+
+test('the 5 second timer sends the queue to PostHog with the project key', () => {
+  const v = visit();
+  assert.equal(v.timers.size, 1);
+  const [tick] = v.timers;
+  assert.equal(tick.ms, 5000);
+  tick();
+  assert.deepEqual(v.names(), ['session_start', 'pageview']);
+  assert.equal(v.beacons[0].url, 'https://us.i.posthog.com/batch/');
+  assert.match(JSON.parse(v.beacons[0].body).api_key, /^phc_\w+$/);
+  tick();
+  assert.equal(v.beacons.length, 1, 'an empty queue sends nothing');
+});
+
+test('a beacon that throws falls back to fetch', () => {
+  const v = visit({ beacon: 'throws' });
+  v.DA.flush();
+  assert.equal(v.fetches.length, 1);
+  assert.deepEqual(v.names(), ['session_start', 'pageview']);
+});
+
+test('opting out in another tab stops this one', () => {
+  const v = visit();
+  v.DA.flush();
+  const sent = v.events().length;
+  v.ls.set('dawn-analytics-off', '1');
+  v.fire('click', { target: link(v.document, { href: 'https://example.com/' }) });
+  v.DA.flush();
+  v.fire('pagehide');
+  assert.equal(v.events().length, sent);
+});
+
+test('browsers without crypto.randomUUID still get a valid id', () => {
+  const v = visit({ uuid: false });
+  v.DA.flush();
+  assert.match(v.events()[0].distinct_id, /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/);
 });
