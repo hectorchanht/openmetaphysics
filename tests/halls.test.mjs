@@ -10,7 +10,7 @@ const halls = [...new Set([...home.matchAll(/href="\/([a-z][a-z-]*)"/g)].map((m)
 const LABELS = ['text', 'agreed', 'tradition', 'open', 'dawn'];
 const block = (s, re) => s.match(re)?.[0];
 
-test('home links to every open hall', () => assert.deepEqual(halls, ['what-is-real', 'what-exists']));
+test('home links to every open hall', () => assert.deepEqual(halls, ['what-is-real', 'what-exists', 'what-is-a-mind']));
 
 for (const slug of halls) {
   const html = read(slug + '.html');
@@ -74,11 +74,28 @@ test('quotations are word for word', () => {
       'Let no man add to these, neither let him take ought from these.',
       'A document is evidence in support of a fact.',
       '未曾有一法，不從因緣生。是故一切法，無不是空者。'],
+    'what-is-a-mind': ['I am, I exist, is necessarily true each time it is expressed by me, or conceived in my mind.',
+      '「即能推者，我將爲心。」佛言：「咄！阿難，此非汝心。」',
+      '惠子曰：「子非魚，安知魚之樂？」莊子曰：「子非我，安知我不知魚之樂？」',
+      'what do I see from the window beyond hats and cloaks that might cover artificial machines, whose motions might be determined by springs?',
+      'I want to know what it is like for a bat to be a bat.',
+      'Why is the performance of these functions accompanied by experience?',
+      'they could never use words or other signs arranged in such a manner as is competent to us in order to declare our thoughts to others',
+      'it is usual to have the polite convention that everyone thinks',
+      'I do not wish to give the impression that I think there is no mystery about consciousness.',
+      'Nobody just looking at my answers can tell that I don’t speak a word of Chinese.'],
   };
   for (const slug of halls) {
     assert.ok(quotes[slug]?.length, `${slug}: list its quotations here`);
     for (const q of quotes[slug]) assert.ok(read(slug + '.html').includes(q), q);
   }
+});
+
+// Whether a machine has experiences is not settled: the page may not label it as anything but open.
+test('what-is-a-mind: AI experience is an open question', () => {
+  const claims = read('what-is-a-mind.html').split('<div class="claim">');
+  const c = claims.find((x) => x.includes('Does any language model have experiences?'));
+  assert.match(c, /lbl lbl-open/);
 });
 
 test('sitemap lists only pages that exist, and robots.txt points to it', () => {

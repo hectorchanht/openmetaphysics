@@ -6,11 +6,13 @@ The most underestimated, most needed subject of the AI era.
 
 Live: https://openmetaphysics.dawnstudio.app/
 
-Status: Hall 1, "What is real?", and hall 2, "What exists?", are open (2026-12-31). Hall 3 is next.
+Status: Hall 1, "What is real?", hall 2, "What exists?", and hall 3, "What is a mind?", are open (2026-12-31). Hall 4 is next.
 
 Hall 1: https://openmetaphysics.dawnstudio.app/what-is-real
 
 Hall 2: https://openmetaphysics.dawnstudio.app/what-exists
+
+Hall 3: https://openmetaphysics.dawnstudio.app/what-is-a-mind
 
 Source: founding idea file in Dawn's records (2026-11-21).
 
