@@ -6,6 +6,14 @@ AI 時代最被低估、亦最為需要的學科。
 
 線上版本：https://openmetaphysics.dawnstudio.app/
 
-狀態：創始階段 — 已初始化，首個 release 籌備中。
+狀態：第一殿「咩係真」已開放（2026-12-31），下一步為第二殿。
+
+第一殿：https://openmetaphysics.dawnstudio.app/what-is-real
 
 來源：Dawn 紀錄中的創始構想檔案（2026-11-21）。
+
+## 開發
+
+- 測試：`node --test tests/*.test.mjs`，以及 `npm ci --prefix tests/browser && npm test --prefix tests/browser`（以 `BASE_URL=https://…` 測試線上版本）。
+- 新殿堂：在根目錄加 `<slug>.html`，將它加入 `dawn-chrome.json` 與 `sitemap.xml`，以 `tests/browser/og.mjs` 繪製 `og-<slug>.png`，再執行 `node scripts/dawn-chrome.mjs sync` 及 `dawn-publish.mjs sync .`。每項陳述只附一個標籤，見 `tests/halls.test.mjs`。
+- Push 至 `main` 即部署。

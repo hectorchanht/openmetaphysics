@@ -8,6 +8,12 @@
     "/404",
     "/dawn-chrome.json",
     "/favicon.svg",
-    "/og.png"
+    "/lang.js",
+    "/og-what-is-real.png",
+    "/og.png",
+    "/robots.txt",
+    "/site.css",
+    "/sitemap.xml",
+    "/what-is-real"
   ]
 }

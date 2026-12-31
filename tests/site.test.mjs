@@ -56,9 +56,10 @@ test('the 404 script comes from dawnstudio.app and names this product', () => {
   assert.match(tags[0], /data-product="openmetaphysics"/);
 });
 
-// The page script does getElementById('langBtn').addEventListener at load: without the button it throws.
+// lang.js does getElementById('langBtn').addEventListener at load: without the button it throws.
 test('the language button the page script needs is on the page once, and in the header config', () => {
   assert.equal(all(/<button\b[^>]*\b(id="langBtn")/g).length, 1);
   assert.match(config.header.actions, /<button\b[^>]*\bid="langBtn"/);
-  assert.ok(html.indexOf('id="langBtn"') < html.indexOf("getElementById('langBtn')"), 'button must come before the script');
+  assert.ok(html.includes('src="/lang.js"'));
+  assert.ok(html.indexOf('id="langBtn"') < html.indexOf('src="/lang.js"'), 'button must come before the script');
 });

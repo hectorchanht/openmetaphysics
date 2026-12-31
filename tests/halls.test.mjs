@@ -1,0 +1,75 @@
+// Hall pages: the truth-label rule, the quotations, and the links between home, halls, sitemap and media card.
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+
+const read = (p) => fs.readFileSync(new URL('../' + p, import.meta.url), 'utf8');
+const home = read('index.html');
+const HOST = `https://${JSON.parse(read('dawn-publish.json')).host}/`;
+const halls = [...new Set([...home.matchAll(/href="\/([a-z][a-z-]*)"/g)].map((m) => m[1]))];
+const LABELS = ['text', 'agreed', 'tradition', 'open', 'dawn'];
+const block = (s, re) => s.match(re)?.[0];
+
+test('home links to at least one hall', () => assert.ok(halls.includes('what-is-real')));
+
+for (const slug of halls) {
+  const html = read(slug + '.html');
+  const one = (re) => { const m = [...html.matchAll(re)]; assert.equal(m.length, 1, String(re)); return m[0][1]; };
+  const lessons = html.split('<section class="lesson"').slice(1, -1);
+
+  test(`${slug}: every claim wears exactly one known label, and a text claim links its source`, () => {
+    const claims = html.split('<div class="claim">').slice(1).map((c) => c.slice(0, c.indexOf('</div>')));
+    assert.ok(claims.length >= 10);
+    for (const c of claims) {
+      const got = [...c.matchAll(/lbl lbl-(\w+)/g)].map((m) => m[1]);
+      assert.equal(got.length, 1, c.slice(0, 120));
+      assert.ok(LABELS.includes(got[0]));
+      if (got[0] === 'text') assert.match(c, /class="src"><a href="https:\/\//);
+    }
+  });
+
+  test(`${slug}: every lesson has an open question and a question for the reader`, () => {
+    assert.ok(lessons.length >= 3);
+    for (const l of lessons) {
+      const claims = l.slice(0, l.indexOf('class="ask"'));
+      assert.ok(claims.includes('lbl-open'), l.slice(0, 60));
+      assert.equal(l.split('class="ask"').length, 2);
+    }
+  });
+
+  test(`${slug}: search and preview tags name this page`, () => {
+    const url = HOST + slug, card = `${HOST}og-${slug}.png`;
+    assert.equal(one(/<link rel="canonical" href="([^"]*)"/g), url);
+    assert.equal(one(/property="og:url" content="([^"]*)"/g), url);
+    assert.equal(one(/property="og:image" content="([^"]*)"/g), card);
+    assert.equal(one(/name="twitter:image" content="([^"]*)"/g), card);
+    const png = fs.readFileSync(new URL(`../og-${slug}.png`, import.meta.url));
+    assert.deepEqual([png.readUInt32BE(16), png.readUInt32BE(20)], [1200, 630]);
+    assert.equal(JSON.parse(one(/ld\+json">([^<]*)</g)).url, url);
+    assert.ok(read('sitemap.xml').includes(`<loc>${url}</loc>`));
+    assert.doesNotMatch(html, /noindex/i);
+  });
+
+  test(`${slug}: theme and analytics blocks are the same as on the home page`, () => {
+    for (const re of [/<script data-dawn-theme[\s\S]*?<\/script>/, /\/\* Dawn Game Analytics[\s\S]*?\n\}\)\(\);/]) {
+      assert.ok(block(home, re));
+      assert.equal(block(html, re), block(home, re));
+    }
+  });
+}
+
+// Copied from the sources linked on the page, checked 2026-12-31.
+test('quotations are word for word', () => {
+  const html = read('what-is-real.html');
+  for (const q of ['To them, I said, the truth would be literally nothing but the shadows of the images.',
+    '凡所有相，皆是虛妄。若見諸相非相，即見如來。',
+    '如月在天，只一而已；及散在江湖，則隨處而見，不可謂月已分也。']) assert.ok(html.includes(q), q);
+});
+
+test('sitemap lists only pages that exist, and robots.txt points to it', () => {
+  for (const [, u] of read('sitemap.xml').matchAll(/<loc>([^<]*)<\/loc>/g)) {
+    assert.ok(u.startsWith(HOST));
+    assert.ok(read((u.slice(HOST.length) || 'index') + '.html'));
+  }
+  assert.ok(read('robots.txt').includes(`Sitemap: ${HOST}sitemap.xml`));
+});

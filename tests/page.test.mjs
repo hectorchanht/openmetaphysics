@@ -1,4 +1,4 @@
-// index.html inline scripts: the language toggle and the analytics client (privacy + events).
+// index.html: the analytics client (privacy + events) and the language pairs.
 // Runs the shipped script text in a vm with a small fake browser; no network.
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -7,14 +7,10 @@ import vm from 'node:vm';
 
 const html = fs.readFileSync(new URL('../index.html', import.meta.url), 'utf8');
 const scripts = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map((m) => m[1]);
-const toggle = scripts.find((s) => s.includes('langBtn'));
 const analytics = scripts.find((s) => s.includes('window.DA'));
 const DAY = 86400000;
 
-test('both inline scripts are present', () => {
-  assert.ok(toggle);
-  assert.ok(analytics);
-});
+test('the analytics script is on the page', () => assert.ok(analytics));
 
 test('every translated element has both languages and starts in English', () => {
   const els = [...html.matchAll(/<(\w+)\b([^>]*\bdata-(?:en|zh)="[^>]*)>([^<]*)</g)];
@@ -27,22 +23,7 @@ test('every translated element has both languages and starts in English', () => 
   }
 });
 
-test('language button flips all copy to Chinese and back', () => {
-  const btn = { textContent: '繁中', addEventListener(type, fn) { this[type] = fn; } };
-  const els = [{ dataset: { en: 'one', zh: '一' }, textContent: 'one' }, { dataset: { en: 'two', zh: '二' }, textContent: 'two' }];
-  vm.runInNewContext(toggle, {
-    document: {
-      documentElement: {},
-      getElementById: (id) => (id === 'langBtn' ? btn : null),
-      querySelectorAll: (q) => (q === '[data-en]' ? els : []),
-    },
-  });
-  const seen = () => [btn.textContent, ...els.map((e) => e.textContent)];
-  btn.click();
-  assert.deepEqual(seen(), ['EN', '一', '二']);
-  btn.click();
-  assert.deepEqual(seen(), ['繁中', 'one', 'two']);
-});
+// The language switch (lang.js) is tested in a real browser: tests/browser/site.test.mjs.
 
 function visit({ storage = {}, dnt, beacon = true, brokenStorage = false, width = 1200, uuid = true } = {}) {
   const ls = new Map(Object.entries(storage));
@@ -152,19 +133,15 @@ test('hiding the tab flushes the queue', () => {
   assert.deepEqual(v.names(), ['session_start', 'pageview']);
 });
 
-// Known product bug (2026-12-28): endSession() sets state.enabled = false and then calls flush(),
-// which returns early when disabled. Remove `todo` once the shared analytics module is fixed.
-const BUG = { todo: 'endSession() disables tracking before flush(), so nothing is sent on pagehide' };
-
-test('leaving the page sends session_end once', BUG, () => {
+test('leaving the page sends session_end once', () => {
   const v = visit();
   v.fire('pagehide');
   v.fire('pagehide');
   assert.deepEqual(v.names(), ['session_start', 'pageview', 'session_end']);
-  assert.equal(v.events()[2].properties.duration_bucket, '<60');
+  assert.equal(v.events()[2].properties.duration_s, '<60');
 });
 
-test('an outbound click that leaves the page is not lost', BUG, () => {
+test('an outbound click that leaves the page is not lost', () => {
   const v = visit();
   v.DA.flush();
   v.fire('click', { target: link(v.document, { href: 'https://dawnstudio.app/' }) });

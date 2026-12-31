@@ -92,10 +92,13 @@ test('trailing * is a prefix rule, and configured functions pass through', async
 test('allowlisted paths exist, and same-site files the page uses are allowlisted', () => {
   const file = { '/': 'index.html', '/404': '404.html' };
   for (const p of JSON.parse(read('_routes.json')).exclude) {
-    assert.ok(fs.existsSync(new URL('..' + (file[p] ? '/' + file[p] : p), import.meta.url)), p);
+    const f = file[p] ? '/' + file[p] : /\.\w+$/.test(p) ? p : p + '.html'; // a hall: /what-is-real is what-is-real.html
+    assert.ok(fs.existsSync(new URL('..' + f, import.meta.url)), p);
   }
-  const refs = [...read('index.html').matchAll(/(?:src|href|content)="([^"]+)"/g)]
-    .map((m) => m[1]).filter((u) => /^\/(?!\/)/.test(u) || u.startsWith(ORIGIN));
-  assert.ok(refs.length >= 4, 'found too few same-site refs');
-  for (const r of refs) assert.equal(isPublic(new URL(r, ORIGIN).pathname), true, r);
+  for (const page of fs.readdirSync(new URL('..', import.meta.url)).filter((f) => /^(?!404).*\.html$/.test(f))) {
+    const refs = [...read(page).matchAll(/(?:src|href|content)="([^"]+)"/g)]
+      .map((m) => m[1]).filter((u) => /^\/(?!\/)/.test(u) || u.startsWith(ORIGIN));
+    assert.ok(refs.length >= 4, 'found too few same-site refs');
+    for (const r of refs) assert.equal(isPublic(new URL(r, ORIGIN).pathname), true, `${page} ${r}`);
+  }
 });

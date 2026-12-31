@@ -12,11 +12,12 @@ import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const ORIGIN = 'https://openmetaphysics.dawnstudio.app';
+const FILES = ['index.html', 'og.png', 'favicon.svg', 'site.css', 'lang.js'];
 
 function site(t, change = () => {}) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'smoke-gate-'));
   t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
-  for (const f of ['index.html', 'og.png', 'favicon.svg']) fs.copyFileSync(path.join(root, f), path.join(dir, f));
+  for (const f of FILES) fs.copyFileSync(path.join(root, f), path.join(dir, f));
   change(dir);
   return dir;
 }
@@ -53,6 +54,7 @@ for (const [name, change, failed] of [
   ['ROADMAP section gone', edit('>ROADMAP<', '><'), ['roadmap']],
   ['language button gone', edit(/<button\b[^>]*id="langBtn"[^>]*>.*?<\/button>/g, ''), ['lang']],
   ['preview image missing', (d) => fs.rmSync(path.join(d, 'og.png')), ['og']],
+  ['styles missing', (d) => fs.rmSync(path.join(d, 'site.css')), ['assets']],
   ['logo missing', (d) => fs.rmSync(path.join(d, 'favicon.svg')), ['assets']],
 ]) {
   test(`red: ${name}`, async (t) => {
@@ -70,7 +72,7 @@ test('live mode: green for a healthy site, red for a missing asset and for a sit
   const server = http.createServer((req, res) => {
     if (mode === 'down') { res.writeHead(500); return res.end(); }
     const name = req.url === '/' ? 'index.html' : req.url.slice(1);
-    if (!['index.html', 'og.png', 'favicon.svg'].includes(name) || (mode === 'no-logo' && name === 'favicon.svg')) {
+    if (!FILES.includes(name) || (mode === 'no-logo' && name === 'favicon.svg')) {
       res.writeHead(404); return res.end();
     }
     let body = fs.readFileSync(path.join(root, name));
