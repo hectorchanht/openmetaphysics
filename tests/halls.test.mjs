@@ -10,7 +10,7 @@ const halls = [...new Set([...home.matchAll(/href="\/([a-z][a-z-]*)"/g)].map((m)
 const LABELS = ['text', 'agreed', 'tradition', 'open', 'dawn'];
 const block = (s, re) => s.match(re)?.[0];
 
-test('home links to every open hall', () => assert.deepEqual(halls, ['what-is-real', 'what-exists', 'what-is-a-mind']));
+test('home links to every open hall', () => assert.deepEqual(halls, ['what-is-real', 'what-exists', 'what-is-a-mind', 'what-is-a-cause']));
 
 for (const slug of halls) {
   const html = read(slug + '.html');
@@ -84,6 +84,12 @@ test('quotations are word for word', () => {
       'it is usual to have the polite convention that everyone thinks',
       'I do not wish to give the impression that I think there is no mystery about consciousness.',
       'Nobody just looking at my answers can tell that I don’t speak a word of Chinese.'],
+    'what-is-a-cause': ["men do not think they know a thing till they have grasped the 'why' of (which is to grasp its primary cause)",
+      'One event follows another; but we never can observe any tie between them.',
+      '諸法不自生，亦不從他生，不共不無因，是故知無生。',
+      'Interventional questions cannot be answered from purely observational information',
+      'if the first object had not been, the second never had existed',
+      'The motion of our body follows upon the command of our will. Of this we are every moment conscious.'],
   };
   for (const slug of halls) {
     assert.ok(quotes[slug]?.length, `${slug}: list its quotations here`);
@@ -96,6 +102,14 @@ test('what-is-a-mind: AI experience is an open question', () => {
   const claims = read('what-is-a-mind.html').split('<div class="claim">');
   const c = claims.find((x) => x.includes('Does any language model have experiences?'));
   assert.match(c, /lbl lbl-open/);
+});
+
+// The same for what moves the hand, and for whether a machine reasons about causes.
+test('what-is-a-cause: the will and machine reasoning are open questions', () => {
+  const claims = read('what-is-a-cause.html').split('<div class="claim">');
+  for (const q of ['Did your decision move your hand?', 'Do such models reason about causes']) {
+    assert.match(claims.find((x) => x.includes(q)), /lbl lbl-open/);
+  }
 });
 
 test('sitemap lists only pages that exist, and robots.txt points to it', () => {
