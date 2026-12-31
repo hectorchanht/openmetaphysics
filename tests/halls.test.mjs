@@ -10,7 +10,7 @@ const halls = [...new Set([...home.matchAll(/href="\/([a-z][a-z-]*)"/g)].map((m)
 const LABELS = ['text', 'agreed', 'tradition', 'open', 'dawn'];
 const block = (s, re) => s.match(re)?.[0];
 
-test('home links to at least one hall', () => assert.ok(halls.includes('what-is-real')));
+test('home links to every open hall', () => assert.deepEqual(halls, ['what-is-real', 'what-exists']));
 
 for (const slug of halls) {
   const html = read(slug + '.html');
@@ -60,10 +60,25 @@ for (const slug of halls) {
 
 // Copied from the sources linked on the page, checked 2026-12-31.
 test('quotations are word for word', () => {
-  const html = read('what-is-real.html');
-  for (const q of ['To them, I said, the truth would be literally nothing but the shadows of the images.',
-    '凡所有相，皆是虛妄。若見諸相非相，即見如來。',
-    '如月在天，只一而已；及散在江湖，則隨處而見，不可謂月已分也。']) assert.ok(html.includes(q), q);
+  const quotes = {
+    'what-is-real': ['To them, I said, the truth would be literally nothing but the shadows of the images.',
+      '凡所有相，皆是虛妄。若見諸相非相，即見如來。',
+      '如月在天，只一而已；及散在江湖，則隨處而見，不可謂月已分也。'],
+    'what-exists': ['I sometimes get disturbed, and begin to think that there is nothing without an idea',
+      'the idea may be like the day which is one and the same in many places at once, and yet continuous with itself',
+      'utterly destroy the power of reasoning',
+      'in the English language; and it is impossible that this word should lie visibly on a page or be heard in any voice',
+      'It does not exist; it only determines things that do exist.',
+      '‘Everything’—and everyone will accept this answer as true.',
+      'To be is to be the value of a variable',
+      'Let no man add to these, neither let him take ought from these.',
+      'A document is evidence in support of a fact.',
+      '未曾有一法，不從因緣生。是故一切法，無不是空者。'],
+  };
+  for (const slug of halls) {
+    assert.ok(quotes[slug]?.length, `${slug}: list its quotations here`);
+    for (const q of quotes[slug]) assert.ok(read(slug + '.html').includes(q), q);
+  }
 });
 
 test('sitemap lists only pages that exist, and robots.txt points to it', () => {

@@ -40,17 +40,22 @@ async function visit(t, path, { init } = {}) {
   await page.goto(base + path);
   return page;
 }
+const PAGES = ['/', '/what-is-real', '/what-exists'];
 const h1 = (page) => page.locator('h1').innerText();
 const lang = (page) => page.evaluate(() => document.documentElement.lang);
 
 describe('site', { concurrency: 4 }, () => {
-test('home announces hall 1 and its link opens it', async (t) => {
+test('home announces the open halls, and the way leads from home to hall 1 to hall 2', async (t) => {
   const page = await visit(t, '/');
-  assert.match(await page.locator('.status').innerText(), /Hall 1 is open/);
+  assert.match(await page.locator('.status').innerText(), /Halls 1 and 2 are open/);
   await page.click('.open-hall');
   await page.waitForURL(/\/what-is-real/);
   assert.equal(await h1(page), 'What is real?');
   assert.equal(await page.locator('.lesson').count(), 5);
+  await page.click('.open-hall');
+  await page.waitForURL(/\/what-exists/);
+  assert.equal(await h1(page), 'What exists?');
+  assert.equal(await page.locator('.lesson').count(), 6);
   assert.deepEqual(page.errors, []);
 });
 
@@ -94,14 +99,14 @@ test('an answer stays closed until the reader asks for it', async (t) => {
 });
 
 test('no page scrolls sideways on a 320 px phone, in either language', async (t) => {
-  for (const path of ['/', '/what-is-real']) for (const l of ['en', 'zh']) {
+  for (const path of PAGES) for (const l of ['en', 'zh']) {
     const page = await visit(t, `${path}?lang=${l}`);
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${path} ${l}`);
   }
 });
 
 test('every text and label reads at 4.5:1 or better in both themes', async (t) => {
-  for (const path of ['/', '/what-is-real']) for (const theme of ['dark', 'light']) {
+  for (const path of PAGES) for (const theme of ['dark', 'light']) {
     const page = await visit(t, path, { init: `localStorage.setItem('dawn-theme', '${theme}')` });
     await page.evaluate(() => document.querySelectorAll('details').forEach((d) => { d.open = true; }));
     const low = await page.evaluate(() => {
@@ -119,6 +124,6 @@ test('every text and label reads at 4.5:1 or better in both themes', async (t) =
 
 test('a page that does not exist answers 404', async (t) => {
   const page = await visit(t, '/');
-  assert.equal((await page.request.get(base + '/what-exists')).status(), 404);
+  assert.equal((await page.request.get(base + '/no-such-hall')).status(), 404);
 });
 });
