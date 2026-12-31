@@ -17,5 +17,5 @@ Source: founding idea file in Dawn's records (2026-11-21).
 ## Development
 
 - Tests: `node --test tests/*.test.mjs`, then `npm ci --prefix tests/browser && npm test --prefix tests/browser` (`BASE_URL=https://…` tests a live site).
-- A new hall: add `<slug>.html` at the root, list it in `dawn-chrome.json` and `sitemap.xml`, draw `og-<slug>.png` with `tests/browser/og.mjs`, then run `node scripts/dawn-chrome.mjs sync` and `dawn-publish.mjs sync .`. Every claim wears exactly one label; `tests/halls.test.mjs` checks it.
+- A new hall: write its content file and run `node scripts/new-hall.mjs <content.json>` (format at the top of the script), which adds `<slug>.html` at the root; list it in `dawn-chrome.json` and `sitemap.xml`, draw `og-<slug>.png` with `tests/browser/og.mjs`, then run `node scripts/dawn-chrome.mjs sync` and `dawn-publish.mjs sync .`. Every claim wears exactly one label; `tests/halls.test.mjs` checks it.
 - A push to `main` deploys.
