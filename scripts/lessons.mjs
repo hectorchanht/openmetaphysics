@@ -8,7 +8,8 @@
 //   label    the least settled label in the lesson, for a reader that shows only one
 //   labels   every kind of claim in the lesson, with its name and how many claims wear it
 //   question the lesson's reader question, and the label our own answer to it wears (reader: OpenAcademy,
-//            learn/halls.js). The answer itself stays on the hall page.
+//            learn/halls.js). The answer itself stays on the hall page. OpenBook, halls.js, reads id, url, title
+//            and question of the lessons its pages name.
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
 

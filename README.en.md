@@ -6,7 +6,7 @@ The most underestimated, most needed subject of the AI era.
 
 Live: https://openmetaphysics.dawnstudio.app/
 
-Status: Hall 1, "What is real?", hall 2, "What exists?", hall 3, "What is a mind?", hall 4, "What is a cause?", hall 5, "What stays the same?", hall 6, "Are you free?", and hall 7, "What is truth?", are open (2026-12-31). Two bridges are open (2027-01-01): every hall lesson is a card to teach back in OpenTeacher, https://openteacher.dawnstudio.app/#path=openmetaphysics, and its question is asked again after a growing gap in OpenAcademy, https://openacademy.dawnstudio.app/learn/metaphysics . Next: bridges to OpenBook and OpenStudy.
+Status: Hall 1, "What is real?", hall 2, "What exists?", hall 3, "What is a mind?", hall 4, "What is a cause?", hall 5, "What stays the same?", hall 6, "Are you free?", and hall 7, "What is truth?", are open (2026-12-31). Three bridges are open (2027-01-01): every hall lesson is a card to teach back in OpenTeacher, https://openteacher.dawnstudio.app/#path=openmetaphysics, its question is asked again after a growing gap in OpenAcademy, https://openacademy.dawnstudio.app/learn/metaphysics, and three lessons are tied both ways to the claims of a book in OpenBook, https://openbook.dawnstudio.app/the-secret#halls . Next: a bridge to OpenStudy.
 
 Hall 1: https://openmetaphysics.dawnstudio.app/what-is-real
 
@@ -28,6 +28,6 @@ Source: founding idea file in Dawn's records (2026-11-21).
 
 - Tests: `node --test tests/*.test.mjs`, then `npm ci --prefix tests/browser && npm test --prefix tests/browser` (`BASE_URL=https://…` tests a live site).
 - A new hall: write its content file and run `node scripts/new-hall.mjs <content.json>` (format at the top of the script), which adds `<slug>.html` at the root; list it in `dawn-chrome.json` and `sitemap.xml`, draw `og-<slug>.png` with `tests/browser/og.mjs`, then run `node scripts/dawn-chrome.mjs sync`, `node scripts/lessons.mjs` and `dawn-publish.mjs sync .`. Every claim wears exactly one label; `tests/halls.test.mjs` checks it.
-- `/lessons.json` (format `openmetaphysics.lessons/v1`) lists every lesson for other Dawn products: id, link, title, the labels its claims wear, its reader question, checked date and sources. Readers: OpenTeacher (`src/lib/teachback.js`) and OpenAcademy (`learn/halls.js`), each with a daily contract check. It is made from the pages: after changing a hall, run `node scripts/lessons.mjs`; `tests/lessons.test.mjs` is red until you do. A lesson id is permanent, because learners' progress is saved under it.
+- `/lessons.json` (format `openmetaphysics.lessons/v1`) lists every lesson for other Dawn products: id, link, title, the labels its claims wear, its reader question, checked date and sources. Readers: OpenTeacher (`src/lib/teachback.js`), OpenAcademy (`learn/halls.js`) and OpenBook (`halls.js`), each with a daily contract check. It is made from the pages: after changing a hall, run `node scripts/lessons.mjs`; `tests/lessons.test.mjs` is red until you do. A lesson id is permanent, because learners' progress is saved under it.
 - See a page as a phone shows it: `npm run look --prefix tests/browser -- <url> "<css selector>" [file.png]` prints the rendered text and saves a screenshot.
 - A push to `main` deploys.

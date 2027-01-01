@@ -88,9 +88,17 @@ test('the generator stops on a page it cannot read whole', () => {
 test('home says which bridge is open and links to it; both READMEs agree', () => {
   const home = read('index.html');
   const status = home.match(/<span class="status"[^>]*>([^<]*)</)[1];
-  const links = ['https://openteacher.dawnstudio.app/#path=openmetaphysics', 'https://openacademy.dawnstudio.app/learn/metaphysics'];
-  assert.match(status, /OpenTeacher, .*OpenAcademy \(2027-01-01\)\. Next: bridges to OpenBook and OpenStudy\./);
+  const links = ['https://openteacher.dawnstudio.app/#path=openmetaphysics', 'https://openacademy.dawnstudio.app/learn/metaphysics', 'https://openbook.dawnstudio.app/the-secret#halls'];
+  assert.match(status, /OpenTeacher, .*OpenAcademy, .*OpenBook \(2027-01-01\)\. Next: a bridge to OpenStudy\./);
   assert.doesNotMatch(status, /roadmap/i);
   for (const link of links) assert.ok(home.includes(`<a class="go" href="${link}"`), link);
   for (const r of ['README.md', 'README.en.md']) for (const link of links) assert.ok(read(r).includes(link), `${r}: ${link}`);
+});
+
+test('the three lessons OpenBook links to link back to its claims', () => {
+  const back = { 'what-is-a-cause': ['storm', 'steps'], 'what-is-truth': ['checking', 'names'], 'are-you-free': ['control', 'blame'] };
+  for (const [hall, [lesson, claim]] of Object.entries(back)) {
+    const section = read(`${hall}.html`).split('<section class="lesson" ').find((s) => s.startsWith(`id="${lesson}"`));
+    assert.ok(section.includes(`<a class="go" href="https://openbook.dawnstudio.app/the-secret#${claim}"`), `${hall}#${lesson}`);
+  }
 });

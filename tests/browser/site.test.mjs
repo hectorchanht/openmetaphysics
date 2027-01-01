@@ -49,6 +49,7 @@ test('home announces the open halls, and the way leads from home through halls 1
   const page = await visit(t, '/');
   assert.match(await page.locator('.status').innerText(), /Halls 1 to 7 are open/);
   assert.match(await page.locator('[data-cta="bridge-openteacher"]').getAttribute('href'), /^https:\/\/openteacher\.dawnstudio\.app\/.*#path=openmetaphysics$/);
+  assert.match(await page.locator('[data-cta="bridge-openbook"]').getAttribute('href'), /^https:\/\/openbook\.dawnstudio\.app\/the-secret(\?lang=\w+)?#halls$/);
   assert.match(await page.locator('[data-cta="bridge-openacademy"]').getAttribute('href'), /^https:\/\/openacademy\.dawnstudio\.app\/learn\/metaphysics/);
   await page.click('.open-hall');
   await page.waitForURL(/\/what-is-real/);
