@@ -7,6 +7,8 @@
 //   id       <hall>-<lesson>, permanent: learners' progress is saved under it
 //   label    the least settled label in the lesson, for a reader that shows only one
 //   labels   every kind of claim in the lesson, with its name and how many claims wear it
+//   question the lesson's reader question, and the label our own answer to it wears (reader: OpenAcademy,
+//            learn/halls.js). The answer itself stays on the hall page.
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
@@ -43,6 +45,10 @@ export function hallLessons(html, slug, site) {
       if (seen) seen.claims++; else labels.push({ id, ...pair(rest, at), claims: 1 });
     }
     if (!labels.length) throw new Error(`${at}: no claims`);
+    const ask = need(body, /<div class="ask">([\s\S]*?)<\/div>/, `reader question in #${anchor}`);
+    const [, answerId, answerName] = need(ask, /<\/summary>([\s\S]*)/, `answer in #${anchor}`).match(/^<span class="lbl lbl-(\w+)"([^>]*)>/) ?? [];
+    if (!SETTLED.includes(answerId)) throw new Error(`${at}: our answer has no known label`);
+    const question = { ...pair(need(ask, /<p class="q"([^>]*)>/, `question text in #${anchor}`), at), answer: { id: answerId, ...pair(answerName, at) } };
     const sources = new Map();
     for (const [, url, rest] of body.matchAll(/<p class="src"><a href="([^"]+)"([^>]*)>/g)) {
       const name = pair(rest, at);
@@ -51,7 +57,7 @@ export function hallLessons(html, slug, site) {
     if (!sources.size) throw new Error(`${at}: no sources`);
     return {
       id: `${slug}-${anchor}`, url: `${site}${slug}#${anchor}`, group, title,
-      label: SETTLED.findLast((l) => labels.some((x) => x.id === l)), labels, checked, sources: [...sources.values()],
+      label: SETTLED.findLast((l) => labels.some((x) => x.id === l)), labels, question, checked, sources: [...sources.values()],
     };
   });
 }

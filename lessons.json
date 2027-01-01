@@ -41,6 +41,15 @@
      "claims": 1
     }
    ],
+   "question": {
+    "en": "Some prisoners become very good at predicting which shadow comes next. Do they know something?",
+    "zh": "有些囚徒極擅長預測下一個出現的影子。他們算是「知道」嗎？",
+    "answer": {
+     "id": "open",
+     "en": "Open question",
+     "zh": "未有定論"
+    }
+   },
    "checked": "2026-12-31",
    "sources": [
     {
@@ -99,6 +108,15 @@
      "claims": 1
     }
    ],
+   "question": {
+    "en": "You show someone a photo and say, “This is my mother.” What is true in that sentence, and what is not?",
+    "zh": "你拿出一張照片說：「這是我媽媽。」這句話哪裏真，哪裏不真？",
+    "answer": {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀"
+    }
+   },
    "checked": "2026-12-31",
    "sources": [
     {
@@ -156,6 +174,15 @@
      "claims": 1
     }
    ],
+   "question": {
+    "en": "Where does the moon image break down when you use it for digital copies?",
+    "zh": "以水中之月比喻數碼副本，在哪一點上不成立？",
+    "answer": {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀"
+    }
+   },
    "checked": "2026-12-31",
    "sources": [
     {
@@ -207,6 +234,15 @@
      "claims": 1
     }
    ],
+   "question": {
+    "en": "A video shows a leader saying something shocking. Ask the three questions. What do you do first?",
+    "zh": "有一段影片，某領袖說了驚人之語。試問那三個問題。你首先會做甚麼？",
+    "answer": {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀"
+    }
+   },
    "checked": "2026-12-31",
    "sources": [
     {
@@ -258,6 +294,15 @@
      "claims": 1
     }
    ],
+   "question": {
+    "en": "The same photo is on a hundred phones. Is the photo like the day, or like the sail?",
+    "zh": "同一張照片存於一百部電話。照片像白晝，還是像帆？",
+    "answer": {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀"
+    }
+   },
    "checked": "2026-12-31",
    "sources": [
     {
@@ -310,6 +355,15 @@
      "claims": 1
     }
    ],
+   "question": {
+    "en": "You delete a photo from your phone. A copy is still in the cloud. Have you deleted the photo?",
+    "zh": "你在電話上刪去一張照片，雲端仍有一份。你刪去了「那張照片」嗎？",
+    "answer": {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀"
+    }
+   },
    "checked": "2026-12-31",
    "sources": [
     {
@@ -356,6 +410,15 @@
      "claims": 1
     }
    ],
+   "question": {
+    "en": "A programmer says, “There is a bug in this program.” What is on their list?",
+    "zh": "程式員說：「這個程式有 bug。」他的清單上有甚麼？",
+    "answer": {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀"
+    }
+   },
    "checked": "2026-12-31",
    "sources": [
     {
@@ -408,6 +471,15 @@
      "claims": 1
     }
    ],
+   "question": {
+    "en": "A line in the Chinese Middle Treatise is usually quoted as 我說即是空, “I say it is empty”. The edition we link in the next lesson prints 我說即是無, “I say it is nothing”. Which is right?",
+    "zh": "《中論》有一句，常被引作「我說即是空」。下一課所連結的版本卻作「我說即是無」。哪一個對？",
+    "answer": {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀"
+    }
+   },
    "checked": "2026-12-31",
    "sources": [
     {
@@ -466,6 +538,15 @@
      "claims": 1
     }
    ],
+   "question": {
+    "en": "A song was never written down. One old woman remembers it. She hums it once, alone, and dies. When did the song stop existing, if it did?",
+    "zh": "有一首歌從未寫下，只有一位老婦人記得。她獨自哼了一次，然後離世。這首歌若已不存在，是何時不再存在？",
+    "answer": {
+     "id": "open",
+     "en": "Open question",
+     "zh": "未有定論"
+    }
+   },
    "checked": "2026-12-31",
    "sources": [
     {
@@ -527,6 +608,15 @@
      "claims": 1
     }
    ],
+   "question": {
+    "en": "You are dreaming, and almost everything you believe in the dream is false. In the dream you think “I exist”. Is that false too?",
+    "zh": "你正在做夢，夢中所信幾乎全是假的。你在夢中想：「我存在。」這也是假的嗎？",
+    "answer": {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀"
+    }
+   },
    "checked": "2026-12-31",
    "sources": [
     {
@@ -589,6 +679,15 @@
      "claims": 1
     }
    ],
+   "question": {
+    "en": "A friend writes to you, “I am fine.” You feel sure that they are not. What are you reading?",
+    "zh": "朋友傳來一句：「我沒事。」你卻肯定不是。你讀的是甚麼？",
+    "answer": {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀"
+    }
+   },
    "checked": "2026-12-31",
    "sources": [
     {
@@ -640,6 +739,15 @@
      "claims": 2
     }
    ],
+   "question": {
+    "en": "Someone who has never been able to taste learns every fact about sugar and the tongue. Is there anything left for them to learn?",
+    "zh": "有人從來嘗不到味道，卻學會了關於糖和舌頭的一切事實。他還有甚麼未知道？",
+    "answer": {
+     "id": "open",
+     "en": "Open question",
+     "zh": "未有定論"
+    }
+   },
    "checked": "2026-12-31",
    "sources": [
     {
@@ -696,6 +804,15 @@
      "claims": 1
     }
    ],
+   "question": {
+    "en": "A student gets full marks in an oral exam. What do the marks tell you, and what do they not?",
+    "zh": "學生口試得滿分。分數說明了甚麼，又沒有說明甚麼？",
+    "answer": {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀"
+    }
+   },
    "checked": "2026-12-31",
    "sources": [
     {
@@ -747,6 +864,15 @@
      "claims": 1
     }
    ],
+   "question": {
+    "en": "A chatbot writes: “I feel sad today.” What has that sentence shown you?",
+    "zh": "聊天機械人寫道：「我今天很難過。」這句話向你顯示了甚麼？",
+    "answer": {
+     "id": "open",
+     "en": "Open question",
+     "zh": "未有定論"
+    }
+   },
    "checked": "2026-12-31",
    "sources": [
     {
@@ -814,6 +940,15 @@
      "claims": 1
     }
    ],
+   "question": {
+    "en": "Why is there a cup on your table? Give four different true answers.",
+    "zh": "你桌上為何有一隻杯？試給出四個不同而皆真的答案。",
+    "answer": {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀"
+    }
+   },
    "checked": "2026-12-31",
    "sources": [
     {
@@ -871,6 +1006,15 @@
      "claims": 1
     }
    ],
+   "question": {
+    "en": "Every morning the rooster crows, and then the sun rises. You have seen it a thousand times. Why do you not say that the rooster raises the sun?",
+    "zh": "每朝雞啼，然後日出，你見過千百次。為何你不說是公雞喚起太陽？",
+    "answer": {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀"
+    }
+   },
    "checked": "2026-12-31",
    "sources": [
     {
@@ -923,6 +1067,15 @@
      "claims": 1
     }
    ],
+   "question": {
+    "en": "A forest burns. There was a dropped match, dry grass, wind, and a ranger who was asleep. Which one was the cause?",
+    "zh": "山火燒毀樹林。現場有一根掉下的火柴、乾草、大風，還有一個睡着了的護林員。哪一個才是原因？",
+    "answer": {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀"
+    }
+   },
    "checked": "2026-12-31",
    "sources": [
     {
@@ -980,6 +1133,15 @@
      "claims": 1
     }
    ],
+   "question": {
+    "en": "An app shows that people who use it every day sleep better. Its advertisement says, “Use it daily and sleep better.” What would you ask?",
+    "zh": "某應用程式的數據顯示，每日使用者睡得較好。廣告說：「每日使用，睡得更好。」你會問甚麼？",
+    "answer": {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀"
+    }
+   },
    "checked": "2026-12-31",
    "sources": [
     {
@@ -1047,6 +1209,15 @@
      "claims": 1
     }
    ],
+   "question": {
+    "en": "A program turns down your loan and writes: “Because your income is too low.” How could you find out whether that is why?",
+    "zh": "程式拒絕你的貸款申請，並寫道：「因為你收入過低。」如何查明這是否真正原因？",
+    "answer": {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀"
+    }
+   },
    "checked": "2026-12-31",
    "sources": [
     {
@@ -1114,6 +1285,15 @@
      "claims": 1
     }
    ],
+   "question": {
+    "en": "A friend buys the same coat as yours. Later you lend yours out, and “the same coat” comes back. Does “same” mean the same thing both times?",
+    "zh": "朋友買了「同一件」外套，與你那件一樣。後來你把自己的借出，「同一件」外套回到你手上。兩次的「同一件」，意思相同嗎？",
+    "answer": {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀"
+    }
+   },
    "checked": "2026-12-31",
    "sources": [
     {
@@ -1176,6 +1356,15 @@
      "claims": 1
     }
    ],
+   "question": {
+    "en": "Over five years your phone gets a new screen, a new battery and a new case. Then you buy another phone and move everything onto it: photos, messages, number. Which one is “your old phone”?",
+    "zh": "五年間，你的電話換過螢幕、電池和外殼。後來你另買一部，把相片、訊息、號碼全部搬過去。哪一部是「你的舊電話」？",
+    "answer": {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀"
+    }
+   },
    "checked": "2026-12-31",
    "sources": [
     {
@@ -1233,6 +1422,15 @@
      "claims": 1
     }
    ],
+   "question": {
+    "en": "“I was fifteen when I wrote that. I am a different person now.” When is that a fair thing to say, and when is it an excuse?",
+    "zh": "「那是我十五歲時寫的，我現在已是另一個人。」這句話何時合理，何時只是藉口？",
+    "answer": {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀"
+    }
+   },
    "checked": "2026-12-31",
    "sources": [
     {
@@ -1289,6 +1487,15 @@
      "claims": 1
     }
    ],
+   "question": {
+    "en": "Your grandmother no longer remembers you, or much of her own life. Is she still your grandmother?",
+    "zh": "祖母已不記得你，連自己的一生也大多忘了。她還是你的祖母嗎？",
+    "answer": {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀"
+    }
+   },
    "checked": "2026-12-31",
    "sources": [
     {
@@ -1340,6 +1547,15 @@
      "claims": 1
     }
    ],
+   "question": {
+    "en": "For a year you have asked one assistant about your medicines, and it has been careful. Today it says: “I have been updated!” The name and your old chats are still there. What carries over, and what does not?",
+    "zh": "一年來，你向同一個助理查詢自己所服的藥，它一直審慎。今日它說：「我已更新！」名稱和舊對話都在。甚麼延續了下來，甚麼沒有？",
+    "answer": {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀"
+    }
+   },
    "checked": "2026-12-31",
    "sources": [
     {
@@ -1386,6 +1602,15 @@
      "claims": 1
     }
    ],
+   "question": {
+    "en": "Your bus is late and you are angry. Which parts of this are up to you?",
+    "zh": "巴士遲到，你很生氣。其中哪些由你作主？",
+    "answer": {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀"
+    }
+   },
    "checked": "2026-12-31",
    "sources": [
     {
@@ -1437,6 +1662,15 @@
      "claims": 1
     }
    ],
+   "question": {
+    "en": "“I only snapped at you because I had not slept.” Is that an explanation, an excuse, or both?",
+    "zh": "「我罵你，只因我沒睡好。」這是解釋、藉口，還是兩者皆是？",
+    "answer": {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀"
+    }
+   },
    "checked": "2026-12-31",
    "sources": [
     {
@@ -1499,6 +1733,15 @@
      "claims": 1
     }
    ],
+   "question": {
+    "en": "You stay in all evening because you want to read. Later you learn that the front door had jammed and nobody could have left. Did you stay freely?",
+    "zh": "你想看書，整晚留在家中。後來才知道大門卡住了，誰也出不去。你是自由地留下嗎？",
+    "answer": {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀"
+    }
+   },
    "checked": "2026-12-31",
    "sources": [
     {
@@ -1550,6 +1793,15 @@
      "claims": 1
     }
    ],
+   "question": {
+    "en": "A friend says: “I always quit. It is just who I am.” What would you answer?",
+    "zh": "朋友說：「我總是半途而廢，我就是這種人。」你會怎樣回應？",
+    "answer": {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀"
+    }
+   },
    "checked": "2026-12-31",
    "sources": [
     {
@@ -1611,6 +1863,15 @@
      "claims": 1
     }
    ],
+   "question": {
+    "en": "You tell an agent to tidy your inbox. It deletes a letter that you needed. “It decided to,” says the company. Who answers for it?",
+    "zh": "你叫 agent 整理信箱，它刪去一封你需要的信。公司說：「是它自己決定的。」誰須負責？",
+    "answer": {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀"
+    }
+   },
    "checked": "2026-12-31",
    "sources": [
     {
@@ -1663,6 +1924,15 @@
      "claims": 1
     }
    ],
+   "question": {
+    "en": "“It will rain here tomorrow.” Is that sentence already true or false today?",
+    "zh": "「明天這裏會下雨。」這句話今天已經有真假嗎？",
+    "answer": {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀"
+    }
+   },
    "checked": "2026-12-31",
    "sources": [
     {
@@ -1719,6 +1989,15 @@
      "claims": 1
     }
    ],
+   "question": {
+    "en": "A message says that a common food cures a serious illness. “My aunt tried it and she got better.” Put it through Mozi’s three tests.",
+    "zh": "有訊息說，某種常見食物能醫治重病：「我姨母試過，真的好了。」請用墨子的三表檢驗它。",
+    "answer": {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀"
+    }
+   },
    "checked": "2026-12-31",
    "sources": [
     {
@@ -1775,6 +2054,15 @@
      "claims": 1
     }
    ],
+   "question": {
+    "en": "The clock on the wall stopped last night at ten past three. You do not know that. You look up at exactly ten past three in the afternoon, and you believe it. Do you know what time it is?",
+    "zh": "牆上的鐘昨晚停在三時十分，你並不知情。下午三時十分正，你抬頭一看，便信了。你知道現在幾點嗎？",
+    "answer": {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀"
+    }
+   },
    "checked": "2026-12-31",
    "sources": [
     {
@@ -1837,6 +2125,15 @@
      "claims": 1
     }
    ],
+   "question": {
+    "en": "“That may be true for you, but it is not true for me.” When is this a fair thing to say?",
+    "zh": "「這對你來說是真的，對我來說不是。」甚麼時候這樣說才算公道？",
+    "answer": {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀"
+    }
+   },
    "checked": "2026-12-31",
    "sources": [
     {
@@ -1893,6 +2190,15 @@
      "claims": 1
     }
    ],
+   "question": {
+    "en": "Pick any claim on this page that you believed at once. What would show that it is wrong?",
+    "zh": "在本頁任選一項你一看便信的陳述。甚麼可以顯示它是錯的？",
+    "answer": {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀"
+    }
+   },
    "checked": "2026-12-31",
    "sources": [
     {

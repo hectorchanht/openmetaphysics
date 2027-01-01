@@ -39,6 +39,20 @@ test('contract v1: the fields OpenTeacher reads', () => {
   }
 });
 
+// Read here from the raw pages, not with the generator.
+test('question: the reader question of the lesson, and the label our answer wears (OpenAcademy reads both)', () => {
+  const text = (s) => s.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+  for (const l of file.lessons) {
+    const [slug, id] = l.url.slice(SITE.length).split('#');
+    const ask = read(`${slug}.html`).split(`<section class="lesson" id="${id}"`)[1].split('</section>')[0].split('<div class="ask">')[1];
+    assert.ok(ask.startsWith('<p class="q" '), l.id);
+    assert.equal(l.question.en, text(ask.split('data-en="')[1].split('"')[0]), l.id);
+    assert.equal(l.question.zh, text(ask.split('data-zh="')[1].split('"')[0]), l.id);
+    assert.equal(l.question.answer.id, ask.split('lbl lbl-')[1].split('"')[0], l.id);
+    assert.ok(l.question.answer.en && l.question.answer.zh, l.id);
+  }
+});
+
 test('a published lesson id never changes: progress is saved under it', () => {
   const ids = file.lessons.map((l) => l.id);
   for (const id of ['what-is-real-cave', 'what-exists-there-is', 'what-is-a-mind-bat', 'what-is-a-cause-tie', 'what-stays-the-same-ship', 'are-you-free-wheel', 'what-is-truth-two-truths']) assert.ok(ids.includes(id), id);
@@ -66,7 +80,7 @@ test('"Widely agreed" always links a source', () => {
 test('the generator stops on a page it cannot read whole', () => {
   const html = read('what-is-real.html');
   assert.equal(hallLessons(html, 'what-is-real', SITE).length, 4);
-  for (const [cut, to] of [[/ data-checked="[^"]*"/, ''], [/lbl lbl-text/g, 'lbl lbl-fact'], [/<h1 /, '<h9 '], [/ data-zh="1\. [^"]*"/, '']]) {
+  for (const [cut, to] of [[/ data-checked="[^"]*"/, ''], [/lbl lbl-text/g, 'lbl lbl-fact'], [/<h1 /, '<h9 '], [/ data-zh="1\. [^"]*"/, ''], ['<p class="q"', '<p'], [/<div class="ask">/, '<div>']]) {
     assert.throws(() => hallLessons(html.replace(cut, to), 'what-is-real', SITE), String(cut));
   }
 });
