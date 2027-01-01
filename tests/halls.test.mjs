@@ -10,7 +10,7 @@ const halls = [...new Set([...home.matchAll(/href="\/([a-z][a-z-]*)"/g)].map((m)
 const LABELS = ['text', 'agreed', 'tradition', 'open', 'dawn'];
 const block = (s, re) => s.match(re)?.[0];
 
-test('home links to every open hall', () => assert.deepEqual(halls, ['what-is-real', 'what-exists', 'what-is-a-mind', 'what-is-a-cause', 'what-stays-the-same', 'are-you-free']));
+test('home links to every open hall', () => assert.deepEqual(halls, ['what-is-real', 'what-exists', 'what-is-a-mind', 'what-is-a-cause', 'what-stays-the-same', 'are-you-free', 'what-is-truth']));
 
 for (const slug of halls) {
   const html = read(slug + '.html');
@@ -107,6 +107,18 @@ test('quotations are word for word', () => {
       'It is intention that I call deeds.',
       'Innocence is the child, and forgetfulness, a new beginning, a game, a self-rolling wheel, a first movement, a holy Yea.',
       'systems where LLMs dynamically direct their own processes and tool usage, maintaining control over how they accomplish tasks'],
+    'what-is-truth': ['To say of what is that it is not, or of what is not that it is, is false, while to say of what is that it is, and of what is not that it is not, is true',
+      'The sentence "snow is white" is true if, and only if, snow is white.',
+      '故言必有三表。何謂三表？子墨子言曰：有本之者，有原之者，有用之者。',
+      '必以衆之耳目之實知有與亡爲儀者也。',
+      'Truth lives, in fact, for the most part on a credit system.',
+      'they are not of much value until they are fastened by the tie of the cause',
+      'it is equally clear that Smith does not know that (e) is true',
+      '知之爲知之，不知爲不知，是知也。',
+      '諸佛依二諦，為眾生說法，一以世俗諦，二第一義諦。',
+      '若不依俗諦，不得第一義。',
+      '使同乎若者正之，旣與若同矣，惡能正之？使同乎我者正之，旣同乎我矣，惡能正之？',
+      'large language models sometimes guess when uncertain, producing plausible yet incorrect statements instead of admitting uncertainty'],
   };
   for (const slug of halls) {
     assert.ok(quotes[slug]?.length, `${slug}: list its quotations here`);
@@ -141,6 +153,14 @@ test('what-stays-the-same: personal identity and the updated assistant are open 
 test('are-you-free: free will and the free agent are open questions', () => {
   const claims = read('are-you-free.html').split('<div class="claim">');
   for (const q of ['With exactly the same past, could you have done otherwise?', 'Is such an agent free']) {
+    assert.match(claims.find((x) => x.includes(q)), /lbl lbl-open/);
+  }
+});
+
+// The same for the liar sentence, and for whether a language model knows what it gets right.
+test('what-is-truth: the liar and the knowing machine are open questions', () => {
+  const claims = read('what-is-truth.html').split('<div class="claim">');
+  for (const q of ['“This sentence is false.”', 'When a language model gives you a right answer, does it know it?']) {
     assert.match(claims.find((x) => x.includes(q)), /lbl lbl-open/);
   }
 });
