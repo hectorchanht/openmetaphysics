@@ -88,9 +88,9 @@ test('the generator stops on a page it cannot read whole', () => {
 test('home says which bridge is open and links to it; both READMEs agree', () => {
   const home = read('index.html');
   const status = home.match(/<span class="status"[^>]*>([^<]*)</)[1];
-  const link = 'https://openteacher.dawnstudio.app/#path=openmetaphysics';
-  assert.match(status, /OpenTeacher \(2027-01-01\)\. Next: bridges to OpenAcademy, OpenStudy and OpenBook\./);
+  const links = ['https://openteacher.dawnstudio.app/#path=openmetaphysics', 'https://openacademy.dawnstudio.app/learn/metaphysics'];
+  assert.match(status, /OpenTeacher, .*OpenAcademy \(2027-01-01\)\. Next: bridges to OpenBook and OpenStudy\./);
   assert.doesNotMatch(status, /roadmap/i);
-  assert.ok(home.includes(`<a class="go" href="${link}"`));
-  for (const r of ['README.md', 'README.en.md']) assert.ok(read(r).includes(link), r);
+  for (const link of links) assert.ok(home.includes(`<a class="go" href="${link}"`), link);
+  for (const r of ['README.md', 'README.en.md']) for (const link of links) assert.ok(read(r).includes(link), `${r}: ${link}`);
 });
