@@ -6,7 +6,7 @@ AI 時代最被低估、亦最為需要的學科。
 
 線上版本：https://openmetaphysics.dawnstudio.app/
 
-狀態：第一殿「咩係真」、第二殿「咩存在」、第三殿「心係乜」及第四殿「因果係乜」已開放（2026-12-31），下一步為第五殿。
+狀態：第一殿「咩係真」、第二殿「咩存在」、第三殿「心係乜」、第四殿「因果係乜」及第五殿「咩冇變」已開放（2026-12-31），下一步為第六殿。
 
 第一殿：https://openmetaphysics.dawnstudio.app/what-is-real
 
@@ -15,6 +15,8 @@ AI 時代最被低估、亦最為需要的學科。
 第三殿：https://openmetaphysics.dawnstudio.app/what-is-a-mind
 
 第四殿：https://openmetaphysics.dawnstudio.app/what-is-a-cause
+
+第五殿：https://openmetaphysics.dawnstudio.app/what-stays-the-same
 
 來源：Dawn 紀錄中的創始構想檔案（2026-11-21）。
 

@@ -40,14 +40,14 @@ async function visit(t, path, { init } = {}) {
   await page.goto(base + path);
   return page;
 }
-const PAGES = ['/', '/what-is-real', '/what-exists', '/what-is-a-mind', '/what-is-a-cause'];
+const PAGES = ['/', '/what-is-real', '/what-exists', '/what-is-a-mind', '/what-is-a-cause', '/what-stays-the-same'];
 const h1 = (page) => page.locator('h1').innerText();
 const lang = (page) => page.evaluate(() => document.documentElement.lang);
 
 describe('site', { concurrency: 4 }, () => {
-test('home announces the open halls, and the way leads from home through halls 1 to 4', async (t) => {
+test('home announces the open halls, and the way leads from home through halls 1 to 5', async (t) => {
   const page = await visit(t, '/');
-  assert.match(await page.locator('.status').innerText(), /Halls 1 to 4 are open/);
+  assert.match(await page.locator('.status').innerText(), /Halls 1 to 5 are open/);
   await page.click('.open-hall');
   await page.waitForURL(/\/what-is-real/);
   assert.equal(await h1(page), 'What is real?');
@@ -63,6 +63,10 @@ test('home announces the open halls, and the way leads from home through halls 1
   await page.click('.open-hall');
   await page.waitForURL(/\/what-is-a-cause/);
   assert.equal(await h1(page), 'What is a cause?');
+  assert.equal(await page.locator('.lesson').count(), 6);
+  await page.click('.open-hall');
+  await page.waitForURL(/\/what-stays-the-same/);
+  assert.equal(await h1(page), 'What stays the same?');
   assert.equal(await page.locator('.lesson').count(), 6);
   assert.deepEqual(page.errors, []);
 });

@@ -10,7 +10,7 @@ const halls = [...new Set([...home.matchAll(/href="\/([a-z][a-z-]*)"/g)].map((m)
 const LABELS = ['text', 'agreed', 'tradition', 'open', 'dawn'];
 const block = (s, re) => s.match(re)?.[0];
 
-test('home links to every open hall', () => assert.deepEqual(halls, ['what-is-real', 'what-exists', 'what-is-a-mind', 'what-is-a-cause']));
+test('home links to every open hall', () => assert.deepEqual(halls, ['what-is-real', 'what-exists', 'what-is-a-mind', 'what-is-a-cause', 'what-stays-the-same']));
 
 for (const slug of halls) {
   const html = read(slug + '.html');
@@ -90,6 +90,14 @@ test('quotations are word for word', () => {
       'Interventional questions cannot be answered from purely observational information',
       'if the first object had not been, the second never had existed',
       'The motion of our body follows upon the command of our will. Of this we are every moment conscious.'],
+    'what-stays-the-same': ['On those stepping into rivers staying the same other and other waters flow.',
+      '子在川上曰：「逝者如斯夫！不舍晝夜。」',
+      'this ship became a standing example among the philosophers, for the logical question of things that grow',
+      'an oak growing from a plant to a great tree, and then lopped, is still the same oak',
+      'It was burning all through the night dependent on just itself.',
+      'as far as this consciousness can be extended backwards to any past action or thought, so far reaches the identity of that person',
+      'Once a versioned package has been released, the contents of that version MUST NOT be modified.',
+      'the behavior of the "same" LLM service can change substantially in a relatively short amount of time'],
   };
   for (const slug of halls) {
     assert.ok(quotes[slug]?.length, `${slug}: list its quotations here`);
@@ -108,6 +116,14 @@ test('what-is-a-mind: AI experience is an open question', () => {
 test('what-is-a-cause: the will and machine reasoning are open questions', () => {
   const claims = read('what-is-a-cause.html').split('<div class="claim">');
   for (const q of ['Did your decision move your hand?', 'Do such models reason about causes']) {
+    assert.match(claims.find((x) => x.includes(q)), /lbl lbl-open/);
+  }
+});
+
+// The same for what makes you the child you were, and for an assistant that runs a new model.
+test('what-stays-the-same: personal identity and the updated assistant are open questions', () => {
+  const claims = read('what-stays-the-same.html').split('<div class="claim">');
+  for (const q of ['What makes the child and you one person?', 'Is an assistant with a new model under the old name still the same assistant?']) {
     assert.match(claims.find((x) => x.includes(q)), /lbl lbl-open/);
   }
 });

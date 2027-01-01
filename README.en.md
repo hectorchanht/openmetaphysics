@@ -6,7 +6,7 @@ The most underestimated, most needed subject of the AI era.
 
 Live: https://openmetaphysics.dawnstudio.app/
 
-Status: Hall 1, "What is real?", hall 2, "What exists?", hall 3, "What is a mind?", and hall 4, "What is a cause?", are open (2026-12-31). Hall 5 is next.
+Status: Hall 1, "What is real?", hall 2, "What exists?", hall 3, "What is a mind?", hall 4, "What is a cause?", and hall 5, "What stays the same?", are open (2026-12-31). Hall 6 is next.
 
 Hall 1: https://openmetaphysics.dawnstudio.app/what-is-real
 
@@ -15,6 +15,8 @@ Hall 2: https://openmetaphysics.dawnstudio.app/what-exists
 Hall 3: https://openmetaphysics.dawnstudio.app/what-is-a-mind
 
 Hall 4: https://openmetaphysics.dawnstudio.app/what-is-a-cause
+
+Hall 5: https://openmetaphysics.dawnstudio.app/what-stays-the-same
 
 Source: founding idea file in Dawn's records (2026-11-21).
 
