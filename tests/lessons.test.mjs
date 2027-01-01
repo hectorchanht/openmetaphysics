@@ -89,10 +89,22 @@ test('home says which bridge is open and links to it; both READMEs agree', () =>
   const home = read('index.html');
   const status = home.match(/<span class="status"[^>]*>([^<]*)</)[1];
   const links = ['https://openteacher.dawnstudio.app/#path=openmetaphysics', 'https://openacademy.dawnstudio.app/learn/metaphysics', 'https://openbook.dawnstudio.app/the-secret#halls'];
-  assert.match(status, /OpenTeacher, .*OpenAcademy, .*OpenBook \(2027-01-01\)\. Next: a bridge to OpenStudy\./);
+  assert.match(status, /OpenTeacher, .*OpenAcademy, .*OpenBook \(2027-01-01\)\. Next: a door to these halls in OpenSchool\./);
   assert.doesNotMatch(status, /roadmap/i);
   for (const link of links) assert.ok(home.includes(`<a class="go" href="${link}"`), link);
   for (const r of ['README.md', 'README.en.md']) for (const link of links) assert.ok(read(r).includes(link), `${r}: ${link}`);
+});
+
+test('OpenStudy, which does not exist, is promised nowhere; OpenSchool is the stated next step', () => {
+  const home = read('index.html');
+  const status = home.match(/<span class="status"[\s\S]*?<\/span>/)[0];
+  const roadmap = home.slice(home.indexOf('<h2 id="roadmap"'), home.indexOf('</main>'));
+  const closing = read('what-is-truth.html').split('id="next"')[1].split('</section>')[0];
+  const places = { status, roadmap, closing, 'README.md': read('README.md'), 'README.en.md': read('README.en.md') };
+  for (const [where, text] of Object.entries(places)) {
+    assert.doesNotMatch(text, /OpenStudy/, where);
+    assert.match(text, /OpenSchool/, where);
+  }
 });
 
 test('the three lessons OpenBook links to link back to its claims', () => {

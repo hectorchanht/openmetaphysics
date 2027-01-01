@@ -6,7 +6,7 @@ The most underestimated, most needed subject of the AI era.
 
 Live: https://openmetaphysics.dawnstudio.app/
 
-Status: Hall 1, "What is real?", hall 2, "What exists?", hall 3, "What is a mind?", hall 4, "What is a cause?", hall 5, "What stays the same?", hall 6, "Are you free?", and hall 7, "What is truth?", are open (2026-12-31). Three bridges are open (2027-01-01): every hall lesson is a card to teach back in OpenTeacher, https://openteacher.dawnstudio.app/#path=openmetaphysics, its question is asked again after a growing gap in OpenAcademy, https://openacademy.dawnstudio.app/learn/metaphysics, and three lessons are tied both ways to the claims of a book in OpenBook, https://openbook.dawnstudio.app/the-secret#halls . Next: a bridge to OpenStudy.
+Status: Hall 1, "What is real?", hall 2, "What exists?", hall 3, "What is a mind?", hall 4, "What is a cause?", hall 5, "What stays the same?", hall 6, "Are you free?", and hall 7, "What is truth?", are open (2026-12-31). Three bridges are open (2027-01-01): every hall lesson is a card to teach back in OpenTeacher, https://openteacher.dawnstudio.app/#path=openmetaphysics, its question is asked again after a growing gap in OpenAcademy, https://openacademy.dawnstudio.app/learn/metaphysics, and three lessons are tied both ways to the claims of a book in OpenBook, https://openbook.dawnstudio.app/the-secret#halls . Next: a door to these halls in OpenSchool, https://openschool.dawnstudio.app/ .
 
 Hall 1: https://openmetaphysics.dawnstudio.app/what-is-real
 
