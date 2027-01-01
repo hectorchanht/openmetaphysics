@@ -2,6 +2,6 @@
   "name": "openmetaphysics-browser-tests",
   "private": true,
   "description": "Browser tests for the site. Kept out of the repo root so Cloudflare Pages stays build-free.",
-  "scripts": { "test": "node --test site.test.mjs", "og": "node og.mjs" },
+  "scripts": { "test": "node --test site.test.mjs", "og": "node og.mjs", "look": "node look.mjs" },
   "devDependencies": { "playwright-core": "^1.55.0" }
 }

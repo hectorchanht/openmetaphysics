@@ -26,4 +26,5 @@ AI 時代最被低估、亦最為需要的學科。
 
 - 測試：`node --test tests/*.test.mjs`，以及 `npm ci --prefix tests/browser && npm test --prefix tests/browser`（以 `BASE_URL=https://…` 測試線上版本）。
 - 新殿堂：寫好內容檔，執行 `node scripts/new-hall.mjs <content.json>`（格式見 script 開首），於根目錄產生 `<slug>.html`；將它加入 `dawn-chrome.json` 與 `sitemap.xml`，以 `tests/browser/og.mjs` 繪製 `og-<slug>.png`，再執行 `node scripts/dawn-chrome.mjs sync` 及 `dawn-publish.mjs sync .`。每項陳述只附一個標籤，見 `tests/halls.test.mjs`。
+- 以手機畫面查看頁面：`npm run look --prefix tests/browser -- <url> "<css selector>" [file.png]` 印出畫面文字，並儲存截圖。
 - Push 至 `main` 即部署。
