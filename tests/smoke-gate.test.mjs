@@ -12,7 +12,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const ORIGIN = 'https://openmetaphysics.dawnstudio.app';
-const FILES = ['index.html', 'og.png', 'favicon.svg', 'site.css', 'lang.js'];
+const FILES = ['index.html', 'og.png', 'favicon.svg', 'site.css', 'lang.js', 'site.webmanifest', 'apple-touch-icon.png'];
 
 function site(t, change = () => {}) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'smoke-gate-'));
