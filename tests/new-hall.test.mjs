@@ -31,6 +31,7 @@ test('text is escaped, and a claim keeps its label, quotation and source', () =>
   assert.ok(html.includes('data-en="a &lt; b &amp; &quot;c&quot;" data-zh="中a &lt; b &amp; &quot;c&quot;">a &lt; b &amp; "c"</p>'));
   assert.ok(html.includes('>$& quote</blockquote>'.replace('&', '&amp;')));
   assert.ok(html.includes('<p class="src"><a href="https://example.com/a"'));
+  assert.ok(html.includes('<section class="lesson" id="one" data-checked="2027-01-01">'), 'lessons.mjs reads the checked date');
 });
 
 test('an unknown label or source, or a text claim with no source, stops the build', () => {

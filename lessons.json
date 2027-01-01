@@ -1,0 +1,1906 @@
+{
+ "format": "openmetaphysics.lessons/v1",
+ "site": "https://openmetaphysics.dawnstudio.app/",
+ "note": "Generated from the hall pages by scripts/lessons.mjs; the pages own every field.",
+ "lessons": [
+  {
+   "id": "what-is-real-cave",
+   "url": "https://openmetaphysics.dawnstudio.app/what-is-real#cave",
+   "group": {
+    "en": "Hall 1: What is real?",
+    "zh": "第一殿：咩係真？"
+   },
+   "title": {
+    "en": "The wall of shadows",
+    "zh": "牆上之影"
+   },
+   "label": "open",
+   "labels": [
+    {
+     "id": "text",
+     "en": "What the text says",
+     "zh": "原文所載",
+     "claims": 1
+    },
+    {
+     "id": "agreed",
+     "en": "Widely agreed",
+     "zh": "普遍共識",
+     "claims": 1
+    },
+    {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀",
+     "claims": 1
+    },
+    {
+     "id": "open",
+     "en": "Open question",
+     "zh": "未有定論",
+     "claims": 1
+    }
+   ],
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.gutenberg.org/ebooks/1497",
+     "title": "Plato, Republic, Book VII, 514a–517c (tr. Jowett)",
+     "title_zh": "柏拉圖《理想國》卷七 514a–517c（Jowett 英譯，中譯自譯）"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/plato-metaphysics/",
+     "title": "Stanford Encyclopedia of Philosophy: Plato's Middle Period Metaphysics and Epistemology",
+     "title_zh": "史丹福哲學百科：柏拉圖中期形上學與知識論"
+    }
+   ]
+  },
+  {
+   "id": "what-is-real-appearance",
+   "url": "https://openmetaphysics.dawnstudio.app/what-is-real#appearance",
+   "group": {
+    "en": "Hall 1: What is real?",
+    "zh": "第一殿：咩係真？"
+   },
+   "title": {
+    "en": "All that has form (相)",
+    "zh": "凡所有相"
+   },
+   "label": "open",
+   "labels": [
+    {
+     "id": "text",
+     "en": "What the text says",
+     "zh": "原文所載",
+     "claims": 1
+    },
+    {
+     "id": "agreed",
+     "en": "Widely agreed",
+     "zh": "普遍共識",
+     "claims": 1
+    },
+    {
+     "id": "tradition",
+     "en": "What a tradition holds",
+     "zh": "傳統所持",
+     "claims": 1
+    },
+    {
+     "id": "open",
+     "en": "Open question",
+     "zh": "未有定論",
+     "claims": 1
+    },
+    {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀",
+     "claims": 1
+    }
+   ],
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.gutenberg.org/ebooks/24098",
+     "title": "Diamond Sutra, tr. Kumārajīva, section 5 (English is ours)",
+     "title_zh": "《金剛般若波羅蜜經》第五分，鳩摩羅什譯"
+    },
+    {
+     "url": "https://archive.org/details/buddhistmahy02cowe",
+     "title": "Diamond Sutra, section 5, tr. F. Max Müller from the Sanskrit (1894): “the possession of signs”",
+     "title_zh": "《金剛經》第五分，F. Max Müller 由梵文英譯（1894）：作 possession of signs（具有標記）"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/nagarjuna/",
+     "title": "Stanford Encyclopedia of Philosophy: Nāgārjuna",
+     "title_zh": "史丹福哲學百科：龍樹"
+    }
+   ]
+  },
+  {
+   "id": "what-is-real-source",
+   "url": "https://openmetaphysics.dawnstudio.app/what-is-real#source",
+   "group": {
+    "en": "Hall 1: What is real?",
+    "zh": "第一殿：咩係真？"
+   },
+   "title": {
+    "en": "One source, many faces",
+    "zh": "一源多相"
+   },
+   "label": "open",
+   "labels": [
+    {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀",
+     "claims": 2
+    },
+    {
+     "id": "text",
+     "en": "What the text says",
+     "zh": "原文所載",
+     "claims": 1
+    },
+    {
+     "id": "agreed",
+     "en": "Widely agreed",
+     "zh": "普遍共識",
+     "claims": 1
+    },
+    {
+     "id": "open",
+     "en": "Open question",
+     "zh": "未有定論",
+     "claims": 1
+    }
+   ],
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://zh.wikisource.org/wiki/%E6%9C%B1%E5%AD%90%E8%AA%9E%E9%A1%9E/094",
+     "title": "Classified Conversations of Master Zhu, book 94 (English is ours)",
+     "title_zh": "《朱子語類》卷九十四"
+    },
+    {
+     "url": "https://zh.wikisource.org/wiki/%E6%9C%B1%E5%AD%90%E8%AA%9E%E9%A1%9E/018",
+     "title": "Classified Conversations of Master Zhu, book 18: one principle, and one moon in all waters",
+     "title_zh": "《朱子語類》卷十八：「萬物各具一理，而萬理同出一源」，並引「一月普現一切水」"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/music/",
+     "title": "Stanford Encyclopedia of Philosophy: The Philosophy of Music, section 2",
+     "title_zh": "史丹福哲學百科：音樂哲學，第 2 節"
+    }
+   ]
+  },
+  {
+   "id": "what-is-real-ai",
+   "url": "https://openmetaphysics.dawnstudio.app/what-is-real#ai",
+   "group": {
+    "en": "Hall 1: What is real?",
+    "zh": "第一殿：咩係真？"
+   },
+   "title": {
+    "en": "The test: a picture nobody took",
+    "zh": "試金石：無人拍攝的照片"
+   },
+   "label": "open",
+   "labels": [
+    {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀",
+     "claims": 2
+    },
+    {
+     "id": "text",
+     "en": "What the text says",
+     "zh": "原文所載",
+     "claims": 2
+    },
+    {
+     "id": "open",
+     "en": "Open question",
+     "zh": "未有定論",
+     "claims": 1
+    }
+   ],
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://plato.stanford.edu/entries/austin-jl/",
+     "title": "Stanford Encyclopedia of Philosophy: John Langshaw Austin",
+     "title_zh": "史丹福哲學百科：J. L. Austin"
+    },
+    {
+     "url": "https://simulation-argument.com/simulation",
+     "title": "Nick Bostrom, Are You Living in a Computer Simulation? (2003)",
+     "title_zh": "Nick Bostrom〈Are You Living in a Computer Simulation?〉（2003）"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/skepticism/",
+     "title": "Stanford Encyclopedia of Philosophy: Skepticism",
+     "title_zh": "史丹福哲學百科：懷疑論"
+    }
+   ]
+  },
+  {
+   "id": "what-exists-forms",
+   "url": "https://openmetaphysics.dawnstudio.app/what-exists#forms",
+   "group": {
+    "en": "Hall 2: What exists?",
+    "zh": "第二殿：咩存在？"
+   },
+   "title": {
+    "en": "Is there a Form of mud?",
+    "zh": "泥也有理型嗎？"
+   },
+   "label": "open",
+   "labels": [
+    {
+     "id": "text",
+     "en": "What the text says",
+     "zh": "原文所載",
+     "claims": 2
+    },
+    {
+     "id": "agreed",
+     "en": "Widely agreed",
+     "zh": "普遍共識",
+     "claims": 1
+    },
+    {
+     "id": "open",
+     "en": "Open question",
+     "zh": "未有定論",
+     "claims": 1
+    }
+   ],
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.gutenberg.org/ebooks/1687",
+     "title": "Plato, Parmenides, 130b–135c (tr. Jowett)",
+     "title_zh": "柏拉圖《巴門尼德篇》130b–135c（Jowett 英譯，中譯自譯）"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/plato-parmenides/",
+     "title": "Stanford Encyclopedia of Philosophy: Plato's Parmenides",
+     "title_zh": "史丹福哲學百科：柏拉圖《巴門尼德篇》"
+    }
+   ]
+  },
+  {
+   "id": "what-exists-copies",
+   "url": "https://openmetaphysics.dawnstudio.app/what-exists#copies",
+   "group": {
+    "en": "Hall 2: What exists?",
+    "zh": "第二殿：咩存在？"
+   },
+   "title": {
+    "en": "How many words?",
+    "zh": "有多少個字？"
+   },
+   "label": "open",
+   "labels": [
+    {
+     "id": "text",
+     "en": "What the text says",
+     "zh": "原文所載",
+     "claims": 2
+    },
+    {
+     "id": "agreed",
+     "en": "Widely agreed",
+     "zh": "普遍共識",
+     "claims": 1
+    },
+    {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀",
+     "claims": 1
+    },
+    {
+     "id": "open",
+     "en": "Open question",
+     "zh": "未有定論",
+     "claims": 1
+    }
+   ],
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://zenodo.org/record/2035681",
+     "title": "C. S. Peirce, Prolegomena to an Apology for Pragmaticism, The Monist (1906), pp. 505–506",
+     "title_zh": "C. S. Peirce〈Prolegomena to an Apology for Pragmaticism〉，The Monist（1906），505–506 頁（中譯自譯）"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/types-tokens/",
+     "title": "Stanford Encyclopedia of Philosophy: Types and Tokens",
+     "title_zh": "史丹福哲學百科：類型與個例"
+    }
+   ]
+  },
+  {
+   "id": "what-exists-there-is",
+   "url": "https://openmetaphysics.dawnstudio.app/what-exists#there-is",
+   "group": {
+    "en": "Hall 2: What exists?",
+    "zh": "第二殿：咩存在？"
+   },
+   "title": {
+    "en": "What does “there is” commit you to?",
+    "zh": "說「有」，要承擔甚麼？"
+   },
+   "label": "open",
+   "labels": [
+    {
+     "id": "text",
+     "en": "What the text says",
+     "zh": "原文所載",
+     "claims": 2
+    },
+    {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀",
+     "claims": 1
+    },
+    {
+     "id": "open",
+     "en": "Open question",
+     "zh": "未有定論",
+     "claims": 1
+    }
+   ],
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://en.wikisource.org/wiki/On_What_There_Is",
+     "title": "W. V. Quine, On What There Is (1948)",
+     "title_zh": "W. V. Quine〈On What There Is〉（1948，中譯自譯）"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/music/",
+     "title": "Stanford Encyclopedia of Philosophy: The Philosophy of Music, section 2",
+     "title_zh": "史丹福哲學百科：音樂哲學，第 2 節"
+    }
+   ]
+  },
+  {
+   "id": "what-exists-canon",
+   "url": "https://openmetaphysics.dawnstudio.app/what-exists#canon",
+   "group": {
+    "en": "Hall 2: What exists?",
+    "zh": "第二殿：咩存在？"
+   },
+   "title": {
+    "en": "Which copy counts?",
+    "zh": "以哪一份為準？"
+   },
+   "label": "open",
+   "labels": [
+    {
+     "id": "agreed",
+     "en": "Widely agreed",
+     "zh": "普遍共識",
+     "claims": 2
+    },
+    {
+     "id": "text",
+     "en": "What the text says",
+     "zh": "原文所載",
+     "claims": 2
+    },
+    {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀",
+     "claims": 1
+    },
+    {
+     "id": "open",
+     "en": "Open question",
+     "zh": "未有定論",
+     "claims": 1
+    }
+   ],
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Biblical_canon",
+     "title": "Wikipedia: Biblical canon",
+     "title_zh": "維基百科：Biblical canon"
+    },
+    {
+     "url": "https://www.newadvent.org/fathers/2806039.htm",
+     "title": "Athanasius, Festal Letter 39 (367), tr. Payne-Smith",
+     "title_zh": "亞他那修《節日書信》第三十九封（367 年，Payne-Smith 英譯，中譯自譯）"
+    }
+   ]
+  },
+  {
+   "id": "what-exists-record",
+   "url": "https://openmetaphysics.dawnstudio.app/what-exists#record",
+   "group": {
+    "en": "Hall 2: What exists?",
+    "zh": "第二殿：咩存在？"
+   },
+   "title": {
+    "en": "The test: a song with no copies",
+    "zh": "試金石：沒有副本的歌"
+   },
+   "label": "open",
+   "labels": [
+    {
+     "id": "text",
+     "en": "What the text says",
+     "zh": "原文所載",
+     "claims": 2
+    },
+    {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀",
+     "claims": 1
+    },
+    {
+     "id": "tradition",
+     "en": "What a tradition holds",
+     "zh": "傳統所持",
+     "claims": 1
+    },
+    {
+     "id": "agreed",
+     "en": "Widely agreed",
+     "zh": "普遍共識",
+     "claims": 1
+    },
+    {
+     "id": "open",
+     "en": "Open question",
+     "zh": "未有定論",
+     "claims": 1
+    }
+   ],
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://people.ischool.berkeley.edu/~buckland/whatdoc.html",
+     "title": "Suzanne Briet (1951), quoted in Michael Buckland, What is a “document”?",
+     "title_zh": "Suzanne Briet（1951），引自 Michael Buckland〈What is a “document”?〉（中譯自譯）"
+    },
+    {
+     "url": "https://zh.wikisource.org/wiki/%E4%B8%AD%E8%AB%96_(%E4%BD%9B%E6%95%99)/24",
+     "title": "Nāgārjuna, Middle Treatise, chapter 24, tr. Kumārajīva (English is ours)",
+     "title_zh": "龍樹《中論》觀四諦品第二十四，鳩摩羅什譯"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/nagarjuna/",
+     "title": "Stanford Encyclopedia of Philosophy: Nāgārjuna",
+     "title_zh": "史丹福哲學百科：龍樹"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/L%27Arianna",
+     "title": "Wikipedia: L'Arianna",
+     "title_zh": "維基百科：L'Arianna"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/music/",
+     "title": "Stanford Encyclopedia of Philosophy: The Philosophy of Music, section 2",
+     "title_zh": "史丹福哲學百科：音樂哲學，第 2 節"
+    }
+   ]
+  },
+  {
+   "id": "what-is-a-mind-doubt",
+   "url": "https://openmetaphysics.dawnstudio.app/what-is-a-mind#doubt",
+   "group": {
+    "en": "Hall 3: What is a mind?",
+    "zh": "第三殿：心係乜？"
+   },
+   "title": {
+    "en": "What can you not doubt?",
+    "zh": "有甚麼不能懷疑？"
+   },
+   "label": "open",
+   "labels": [
+    {
+     "id": "text",
+     "en": "What the text says",
+     "zh": "原文所載",
+     "claims": 3
+    },
+    {
+     "id": "tradition",
+     "en": "What a tradition holds",
+     "zh": "傳統所持",
+     "claims": 1
+    },
+    {
+     "id": "open",
+     "en": "Open question",
+     "zh": "未有定論",
+     "claims": 1
+    }
+   ],
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://en.wikisource.org/wiki/Meditations_on_First_Philosophy/Meditation_II",
+     "title": "Descartes, Meditation II (1641), English translation on Wikisource",
+     "title_zh": "笛卡兒《沉思錄》第二沉思（1641，Wikisource 英譯，中譯自譯）"
+    },
+    {
+     "url": "https://zh.wikisource.org/wiki/%E5%A4%A7%E4%BD%9B%E9%A0%82%E5%A6%82%E4%BE%86%E5%AF%86%E5%9B%A0%E4%BF%AE%E8%AD%89%E4%BA%86%E7%BE%A9%E8%AB%B8%E8%8F%A9%E8%96%A9%E8%90%AC%E8%A1%8C%E9%A6%96%E6%A5%9E%E5%9A%B4%E7%B6%93/%E5%8D%B7%E4%B8%80",
+     "title": "Śūraṅgama Sūtra, scroll 1 (English is ours)",
+     "title_zh": "《大佛頂首楞嚴經》卷一"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/mind-indian-buddhism/",
+     "title": "Stanford Encyclopedia of Philosophy: Mind in Indian Buddhist Philosophy",
+     "title_zh": "史丹福哲學百科：印度佛教哲學中的心"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/dualism/",
+     "title": "Stanford Encyclopedia of Philosophy: Dualism",
+     "title_zh": "史丹福哲學百科：二元論"
+    }
+   ]
+  },
+  {
+   "id": "what-is-a-mind-fish",
+   "url": "https://openmetaphysics.dawnstudio.app/what-is-a-mind#fish",
+   "group": {
+    "en": "Hall 3: What is a mind?",
+    "zh": "第三殿：心係乜？"
+   },
+   "title": {
+    "en": "How do you know the fish are happy?",
+    "zh": "安知魚之樂？"
+   },
+   "label": "open",
+   "labels": [
+    {
+     "id": "text",
+     "en": "What the text says",
+     "zh": "原文所載",
+     "claims": 2
+    },
+    {
+     "id": "agreed",
+     "en": "Widely agreed",
+     "zh": "普遍共識",
+     "claims": 1
+    },
+    {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀",
+     "claims": 1
+    },
+    {
+     "id": "open",
+     "en": "Open question",
+     "zh": "未有定論",
+     "claims": 1
+    }
+   ],
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://zh.wikisource.org/wiki/%E8%8E%8A%E5%AD%90/%E7%A7%8B%E6%B0%B4",
+     "title": "Zhuangzi, “Autumn Floods” (English is ours)",
+     "title_zh": "《莊子・秋水》"
+    },
+    {
+     "url": "https://en.wikisource.org/wiki/Meditations_on_First_Philosophy/Meditation_II",
+     "title": "Descartes, Meditation II (1641), English translation on Wikisource",
+     "title_zh": "笛卡兒《沉思錄》第二沉思（1641，Wikisource 英譯，中譯自譯）"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/other-minds/",
+     "title": "Stanford Encyclopedia of Philosophy: Other Minds",
+     "title_zh": "史丹福哲學百科：他心問題"
+    }
+   ]
+  },
+  {
+   "id": "what-is-a-mind-bat",
+   "url": "https://openmetaphysics.dawnstudio.app/what-is-a-mind#bat",
+   "group": {
+    "en": "Hall 3: What is a mind?",
+    "zh": "第三殿：心係乜？"
+   },
+   "title": {
+    "en": "What is it like?",
+    "zh": "那是甚麼感覺？"
+   },
+   "label": "open",
+   "labels": [
+    {
+     "id": "text",
+     "en": "What the text says",
+     "zh": "原文所載",
+     "claims": 2
+    },
+    {
+     "id": "agreed",
+     "en": "Widely agreed",
+     "zh": "普遍共識",
+     "claims": 1
+    },
+    {
+     "id": "open",
+     "en": "Open question",
+     "zh": "未有定論",
+     "claims": 2
+    }
+   ],
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.cs.ox.ac.uk/activities/ieg/e-library/sources/nagel_bat.pdf",
+     "title": "Thomas Nagel, What Is It Like to Be a Bat?, The Philosophical Review (1974)",
+     "title_zh": "Thomas Nagel〈What Is It Like to Be a Bat?〉，The Philosophical Review（1974，中譯自譯）"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/consciousness/",
+     "title": "Stanford Encyclopedia of Philosophy: Consciousness",
+     "title_zh": "史丹福哲學百科：意識"
+    },
+    {
+     "url": "https://consc.net/papers/facing.html",
+     "title": "David Chalmers, Facing Up to the Problem of Consciousness (1995)",
+     "title_zh": "David Chalmers〈Facing Up to the Problem of Consciousness〉（1995，中譯自譯）"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/consciousness-animal/",
+     "title": "Stanford Encyclopedia of Philosophy: Animal Consciousness",
+     "title_zh": "史丹福哲學百科：動物意識"
+    }
+   ]
+  },
+  {
+   "id": "what-is-a-mind-test",
+   "url": "https://openmetaphysics.dawnstudio.app/what-is-a-mind#test",
+   "group": {
+    "en": "Hall 3: What is a mind?",
+    "zh": "第三殿：心係乜？"
+   },
+   "title": {
+    "en": "Can a test find a mind?",
+    "zh": "心可以測試嗎？"
+   },
+   "label": "open",
+   "labels": [
+    {
+     "id": "text",
+     "en": "What the text says",
+     "zh": "原文所載",
+     "claims": 3
+    },
+    {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀",
+     "claims": 1
+    },
+    {
+     "id": "open",
+     "en": "Open question",
+     "zh": "未有定論",
+     "claims": 1
+    }
+   ],
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.gutenberg.org/ebooks/59",
+     "title": "Descartes, Discourse on the Method (1637), part V, English translation on Project Gutenberg",
+     "title_zh": "笛卡兒《談談方法》（1637）第五部分（Project Gutenberg 英譯，中譯自譯）"
+    },
+    {
+     "url": "https://courses.cs.umbc.edu/471/papers/turing.pdf",
+     "title": "A. M. Turing, Computing Machinery and Intelligence, Mind (1950)",
+     "title_zh": "A. M. Turing〈Computing Machinery and Intelligence〉，Mind（1950，中譯自譯）"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/turing-test/",
+     "title": "Stanford Encyclopedia of Philosophy: The Turing Test",
+     "title_zh": "史丹福哲學百科：圖靈測試"
+    }
+   ]
+  },
+  {
+   "id": "what-is-a-mind-reader",
+   "url": "https://openmetaphysics.dawnstudio.app/what-is-a-mind#reader",
+   "group": {
+    "en": "Hall 3: What is a mind?",
+    "zh": "第三殿：心係乜？"
+   },
+   "title": {
+    "en": "The test: does anyone read the record?",
+    "zh": "試金石：讀紀錄的，是否真有其人？"
+   },
+   "label": "open",
+   "labels": [
+    {
+     "id": "text",
+     "en": "What the text says",
+     "zh": "原文所載",
+     "claims": 4
+    },
+    {
+     "id": "open",
+     "en": "Open question",
+     "zh": "未有定論",
+     "claims": 2
+    },
+    {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀",
+     "claims": 1
+    }
+   ],
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://zoo.cs.yale.edu/classes/cs458/lectures/minds-brains-and-programs.pdf",
+     "title": "John Searle, Minds, Brains, and Programs, Behavioral and Brain Sciences (1980)",
+     "title_zh": "John Searle〈Minds, Brains, and Programs〉，Behavioral and Brain Sciences（1980，中譯自譯）"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/chinese-room/",
+     "title": "Stanford Encyclopedia of Philosophy: The Chinese Room Argument",
+     "title_zh": "史丹福哲學百科：中文房間論證"
+    },
+    {
+     "url": "https://arxiv.org/abs/2303.07103",
+     "title": "David Chalmers, Could a Large Language Model be Conscious? (2023)",
+     "title_zh": "David Chalmers〈Could a Large Language Model be Conscious?〉（2023）"
+    },
+    {
+     "url": "https://arxiv.org/abs/2308.08708",
+     "title": "Patrick Butlin and 18 others, Consciousness in Artificial Intelligence (2023)",
+     "title_zh": "Patrick Butlin 等十九人〈Consciousness in Artificial Intelligence〉（2023）"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/consciousness/",
+     "title": "Stanford Encyclopedia of Philosophy: Consciousness",
+     "title_zh": "史丹福哲學百科：意識"
+    }
+   ]
+  },
+  {
+   "id": "what-is-a-cause-why",
+   "url": "https://openmetaphysics.dawnstudio.app/what-is-a-cause#why",
+   "group": {
+    "en": "Hall 4: What is a cause?",
+    "zh": "第四殿：因果係乜？"
+   },
+   "title": {
+    "en": "Why is he walking?",
+    "zh": "他為何散步？"
+   },
+   "label": "open",
+   "labels": [
+    {
+     "id": "text",
+     "en": "What the text says",
+     "zh": "原文所載",
+     "claims": 2
+    },
+    {
+     "id": "agreed",
+     "en": "Widely agreed",
+     "zh": "普遍共識",
+     "claims": 1
+    },
+    {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀",
+     "claims": 1
+    },
+    {
+     "id": "open",
+     "en": "Open question",
+     "zh": "未有定論",
+     "claims": 1
+    }
+   ],
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://classics.mit.edu/Aristotle/physics.2.ii.html",
+     "title": "Aristotle, Physics, Book II, part 3 (tr. Hardie and Gaye)",
+     "title_zh": "亞里士多德《物理學》卷二第三章（Hardie 與 Gaye 英譯，中譯自譯）"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/aristotle-causality/",
+     "title": "Stanford Encyclopedia of Philosophy: Aristotle on Causality",
+     "title_zh": "史丹福哲學百科：亞里士多德論因果"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/teleology-biology/",
+     "title": "Stanford Encyclopedia of Philosophy: Teleological Notions in Biology",
+     "title_zh": "史丹福哲學百科：生物學中的目的論概念"
+    }
+   ]
+  },
+  {
+   "id": "what-is-a-cause-tie",
+   "url": "https://openmetaphysics.dawnstudio.app/what-is-a-cause#tie",
+   "group": {
+    "en": "Hall 4: What is a cause?",
+    "zh": "第四殿：因果係乜？"
+   },
+   "title": {
+    "en": "What do you see when the ball moves?",
+    "zh": "球動之時，你看見甚麼？"
+   },
+   "label": "open",
+   "labels": [
+    {
+     "id": "text",
+     "en": "What the text says",
+     "zh": "原文所載",
+     "claims": 2
+    },
+    {
+     "id": "agreed",
+     "en": "Widely agreed",
+     "zh": "普遍共識",
+     "claims": 1
+    },
+    {
+     "id": "open",
+     "en": "Open question",
+     "zh": "未有定論",
+     "claims": 1
+    },
+    {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀",
+     "claims": 1
+    }
+   ],
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.gutenberg.org/ebooks/9662",
+     "title": "David Hume, An Enquiry Concerning Human Understanding (1748), section VII",
+     "title_zh": "休謨《人類理解研究》（1748）第七章（中譯自譯）"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/hume/",
+     "title": "Stanford Encyclopedia of Philosophy: David Hume",
+     "title_zh": "史丹福哲學百科：休謨"
+    }
+   ]
+  },
+  {
+   "id": "what-is-a-cause-pot",
+   "url": "https://openmetaphysics.dawnstudio.app/what-is-a-cause#pot",
+   "group": {
+    "en": "Hall 4: What is a cause?",
+    "zh": "第四殿：因果係乜？"
+   },
+   "title": {
+    "en": "Which one is the cause?",
+    "zh": "哪一個才是因？"
+   },
+   "label": "open",
+   "labels": [
+    {
+     "id": "text",
+     "en": "What the text says",
+     "zh": "原文所載",
+     "claims": 2
+    },
+    {
+     "id": "tradition",
+     "en": "What a tradition holds",
+     "zh": "傳統所持",
+     "claims": 1
+    },
+    {
+     "id": "agreed",
+     "en": "Widely agreed",
+     "zh": "普遍共識",
+     "claims": 1
+    },
+    {
+     "id": "open",
+     "en": "Open question",
+     "zh": "未有定論",
+     "claims": 1
+    }
+   ],
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://zh.wikisource.org/wiki/%E4%B8%AD%E8%AB%96_(%E4%BD%9B%E6%95%99)/01",
+     "title": "Nāgārjuna, Middle Treatise, chapter 1, tr. Kumārajīva (English is ours)",
+     "title_zh": "龍樹《中論》觀因緣品第一，鳩摩羅什譯"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/nagarjuna/",
+     "title": "Stanford Encyclopedia of Philosophy: Nāgārjuna",
+     "title_zh": "史丹福哲學百科：龍樹"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/causation-metaphysics/",
+     "title": "Stanford Encyclopedia of Philosophy: The Metaphysics of Causation",
+     "title_zh": "史丹福哲學百科：因果的形上學"
+    }
+   ]
+  },
+  {
+   "id": "what-is-a-cause-storm",
+   "url": "https://openmetaphysics.dawnstudio.app/what-is-a-cause#storm",
+   "group": {
+    "en": "Hall 4: What is a cause?",
+    "zh": "第四殿：因果係乜？"
+   },
+   "title": {
+    "en": "Does the barometer bring the storm?",
+    "zh": "是氣壓計帶來風暴嗎？"
+   },
+   "label": "open",
+   "labels": [
+    {
+     "id": "agreed",
+     "en": "Widely agreed",
+     "zh": "普遍共識",
+     "claims": 2
+    },
+    {
+     "id": "text",
+     "en": "What the text says",
+     "zh": "原文所載",
+     "claims": 2
+    },
+    {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀",
+     "claims": 1
+    },
+    {
+     "id": "open",
+     "en": "Open question",
+     "zh": "未有定論",
+     "claims": 1
+    }
+   ],
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://plato.stanford.edu/entries/causation-probabilistic/",
+     "title": "Stanford Encyclopedia of Philosophy: Probabilistic Causation",
+     "title_zh": "史丹福哲學百科：概率因果論"
+    },
+    {
+     "url": "https://arxiv.org/abs/1801.04016",
+     "title": "Judea Pearl, Theoretical Impediments to Machine Learning (2018)",
+     "title_zh": "Judea Pearl〈Theoretical Impediments to Machine Learning〉（2018，中譯自譯）"
+    },
+    {
+     "url": "https://www.gutenberg.org/ebooks/9662",
+     "title": "David Hume, An Enquiry Concerning Human Understanding (1748), section VII",
+     "title_zh": "休謨《人類理解研究》（1748）第七章（中譯自譯）"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/causation-counterfactual/",
+     "title": "Stanford Encyclopedia of Philosophy: Counterfactual Theories of Causation",
+     "title_zh": "史丹福哲學百科：因果的反事實理論"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/causation-metaphysics/",
+     "title": "Stanford Encyclopedia of Philosophy: The Metaphysics of Causation",
+     "title_zh": "史丹福哲學百科：因果的形上學"
+    }
+   ]
+  },
+  {
+   "id": "what-is-a-cause-hand",
+   "url": "https://openmetaphysics.dawnstudio.app/what-is-a-cause#hand",
+   "group": {
+    "en": "Hall 4: What is a cause?",
+    "zh": "第四殿：因果係乜？"
+   },
+   "title": {
+    "en": "The test: what moved your hand?",
+    "zh": "試金石：是甚麼令你的手動？"
+   },
+   "label": "open",
+   "labels": [
+    {
+     "id": "text",
+     "en": "What the text says",
+     "zh": "原文所載",
+     "claims": 3
+    },
+    {
+     "id": "agreed",
+     "en": "Widely agreed",
+     "zh": "普遍共識",
+     "claims": 2
+    },
+    {
+     "id": "open",
+     "en": "Open question",
+     "zh": "未有定論",
+     "claims": 2
+    },
+    {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀",
+     "claims": 1
+    }
+   ],
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.gutenberg.org/ebooks/9662",
+     "title": "David Hume, An Enquiry Concerning Human Understanding (1748), section VII",
+     "title_zh": "休謨《人類理解研究》（1748）第七章（中譯自譯）"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/mental-causation/",
+     "title": "Stanford Encyclopedia of Philosophy: Mental Causation",
+     "title_zh": "史丹福哲學百科：心靈因果"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/freewill/",
+     "title": "Stanford Encyclopedia of Philosophy: Free Will",
+     "title_zh": "史丹福哲學百科：自由意志"
+    },
+    {
+     "url": "https://arxiv.org/abs/2306.05836",
+     "title": "Zhijing Jin and others, Can Large Language Models Infer Causation from Correlation? (2023)",
+     "title_zh": "Zhijing Jin 等〈Can Large Language Models Infer Causation from Correlation?〉（2023）"
+    },
+    {
+     "url": "https://arxiv.org/abs/2305.00050",
+     "title": "Emre Kıcıman and others, Causal Reasoning and Large Language Models (2023)",
+     "title_zh": "Emre Kıcıman 等〈Causal Reasoning and Large Language Models〉（2023）"
+    }
+   ]
+  },
+  {
+   "id": "what-stays-the-same-river",
+   "url": "https://openmetaphysics.dawnstudio.app/what-stays-the-same#river",
+   "group": {
+    "en": "Hall 5: What stays the same?",
+    "zh": "第五殿：咩冇變？"
+   },
+   "title": {
+    "en": "Can you step into the same river twice?",
+    "zh": "人能兩次踏進同一條河嗎？"
+   },
+   "label": "open",
+   "labels": [
+    {
+     "id": "text",
+     "en": "What the text says",
+     "zh": "原文所載",
+     "claims": 2
+    },
+    {
+     "id": "agreed",
+     "en": "Widely agreed",
+     "zh": "普遍共識",
+     "claims": 1
+    },
+    {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀",
+     "claims": 1
+    },
+    {
+     "id": "open",
+     "en": "Open question",
+     "zh": "未有定論",
+     "claims": 1
+    }
+   ],
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://plato.stanford.edu/entries/heraclitus/",
+     "title": "Stanford Encyclopedia of Philosophy: Heraclitus",
+     "title_zh": "史丹福哲學百科：赫拉克利特"
+    },
+    {
+     "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E5%AD%90%E7%BD%95%E7%AC%AC%E4%B9%9D",
+     "title": "Analects, book 9 (English is ours)",
+     "title_zh": "《論語》子罕第九"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/identity/",
+     "title": "Stanford Encyclopedia of Philosophy: Identity",
+     "title_zh": "史丹福哲學百科：同一性"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/temporal-parts/",
+     "title": "Stanford Encyclopedia of Philosophy: Temporal Parts",
+     "title_zh": "史丹福哲學百科：時間部分"
+    }
+   ]
+  },
+  {
+   "id": "what-stays-the-same-ship",
+   "url": "https://openmetaphysics.dawnstudio.app/what-stays-the-same#ship",
+   "group": {
+    "en": "Hall 5: What stays the same?",
+    "zh": "第五殿：咩冇變？"
+   },
+   "title": {
+    "en": "Which one is the ship?",
+    "zh": "哪一艘才是那艘船？"
+   },
+   "label": "open",
+   "labels": [
+    {
+     "id": "text",
+     "en": "What the text says",
+     "zh": "原文所載",
+     "claims": 2
+    },
+    {
+     "id": "agreed",
+     "en": "Widely agreed",
+     "zh": "普遍共識",
+     "claims": 1
+    },
+    {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀",
+     "claims": 1
+    },
+    {
+     "id": "open",
+     "en": "Open question",
+     "zh": "未有定論",
+     "claims": 1
+    }
+   ],
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://classics.mit.edu/Plutarch/theseus.html",
+     "title": "Plutarch, Life of Theseus (tr. Dryden)",
+     "title_zh": "普魯塔克《忒修斯傳》（Dryden 英譯，中譯自譯）"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/material-constitution/",
+     "title": "Stanford Encyclopedia of Philosophy: Material Constitution",
+     "title_zh": "史丹福哲學百科：物質構成"
+    },
+    {
+     "url": "https://www.gutenberg.org/ebooks/10615",
+     "title": "John Locke, An Essay Concerning Human Understanding, Book II, chapter 27",
+     "title_zh": "洛克《人類理解論》卷二第二十七章（中譯自譯）"
+    }
+   ]
+  },
+  {
+   "id": "what-stays-the-same-lamp",
+   "url": "https://openmetaphysics.dawnstudio.app/what-stays-the-same#lamp",
+   "group": {
+    "en": "Hall 5: What stays the same?",
+    "zh": "第五殿：咩冇變？"
+   },
+   "title": {
+    "en": "Are you the child in the photograph?",
+    "zh": "你是照片中那個小孩嗎？"
+   },
+   "label": "open",
+   "labels": [
+    {
+     "id": "text",
+     "en": "What the text says",
+     "zh": "原文所載",
+     "claims": 3
+    },
+    {
+     "id": "tradition",
+     "en": "What a tradition holds",
+     "zh": "傳統所持",
+     "claims": 1
+    },
+    {
+     "id": "open",
+     "en": "Open question",
+     "zh": "未有定論",
+     "claims": 1
+    },
+    {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀",
+     "claims": 1
+    }
+   ],
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://suttacentral.net/mil3.2.1/en/kelly",
+     "title": "Questions of King Milinda 3.2.1 (tr. Kelly)",
+     "title_zh": "《彌蘭王問經》3.2.1（Kelly 英譯，中譯自譯）"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/mind-indian-buddhism/",
+     "title": "Stanford Encyclopedia of Philosophy: Mind in Indian Buddhist Philosophy",
+     "title_zh": "史丹福哲學百科：印度佛教哲學中的心"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/16009139/",
+     "title": "Kirsty Spalding and others, Retrospective Birth Dating of Cells in Humans (2005), abstract",
+     "title_zh": "Kirsty Spalding 等〈Retrospective Birth Dating of Cells in Humans〉（2005）摘要"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/identity-personal/",
+     "title": "Stanford Encyclopedia of Philosophy: Personal Identity",
+     "title_zh": "史丹福哲學百科：人格同一"
+    }
+   ]
+  },
+  {
+   "id": "what-stays-the-same-memory",
+   "url": "https://openmetaphysics.dawnstudio.app/what-stays-the-same#memory",
+   "group": {
+    "en": "Hall 5: What stays the same?",
+    "zh": "第五殿：咩冇變？"
+   },
+   "title": {
+    "en": "Is it memory that makes you you?",
+    "zh": "是記憶令你成為你嗎？"
+   },
+   "label": "open",
+   "labels": [
+    {
+     "id": "text",
+     "en": "What the text says",
+     "zh": "原文所載",
+     "claims": 2
+    },
+    {
+     "id": "agreed",
+     "en": "Widely agreed",
+     "zh": "普遍共識",
+     "claims": 2
+    },
+    {
+     "id": "open",
+     "en": "Open question",
+     "zh": "未有定論",
+     "claims": 1
+    }
+   ],
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.gutenberg.org/ebooks/10615",
+     "title": "John Locke, An Essay Concerning Human Understanding, Book II, chapter 27",
+     "title_zh": "洛克《人類理解論》卷二第二十七章（中譯自譯）"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/locke-personal-identity/",
+     "title": "Stanford Encyclopedia of Philosophy: Locke on Personal Identity",
+     "title_zh": "史丹福哲學百科：洛克論人格同一"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/identity-personal/",
+     "title": "Stanford Encyclopedia of Philosophy: Personal Identity",
+     "title_zh": "史丹福哲學百科：人格同一"
+    }
+   ]
+  },
+  {
+   "id": "what-stays-the-same-version",
+   "url": "https://openmetaphysics.dawnstudio.app/what-stays-the-same#version",
+   "group": {
+    "en": "Hall 5: What stays the same?",
+    "zh": "第五殿：咩冇變？"
+   },
+   "title": {
+    "en": "The test: is the new version still it?",
+    "zh": "試金石：新版本還是它嗎？"
+   },
+   "label": "open",
+   "labels": [
+    {
+     "id": "text",
+     "en": "What the text says",
+     "zh": "原文所載",
+     "claims": 2
+    },
+    {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀",
+     "claims": 2
+    },
+    {
+     "id": "open",
+     "en": "Open question",
+     "zh": "未有定論",
+     "claims": 1
+    }
+   ],
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://semver.org/",
+     "title": "Semantic Versioning 2.0.0",
+     "title_zh": "Semantic Versioning 2.0.0（中譯自譯）"
+    },
+    {
+     "url": "https://arxiv.org/abs/2307.09009",
+     "title": "Lingjiao Chen, Matei Zaharia and James Zou, How is ChatGPT’s behavior changing over time? (2023), abstract",
+     "title_zh": "Lingjiao Chen、Matei Zaharia、James Zou〈How is ChatGPT’s behavior changing over time?〉（2023）摘要（中譯自譯）"
+    }
+   ]
+  },
+  {
+   "id": "are-you-free-control",
+   "url": "https://openmetaphysics.dawnstudio.app/are-you-free#control",
+   "group": {
+    "en": "Hall 6: Are you free?",
+    "zh": "第六殿：你自由嗎？"
+   },
+   "title": {
+    "en": "What is up to you?",
+    "zh": "甚麼由你作主？"
+   },
+   "label": "open",
+   "labels": [
+    {
+     "id": "text",
+     "en": "What the text says",
+     "zh": "原文所載",
+     "claims": 2
+    },
+    {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀",
+     "claims": 1
+    },
+    {
+     "id": "open",
+     "en": "Open question",
+     "zh": "未有定論",
+     "claims": 1
+    }
+   ],
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://classics.mit.edu/Epictetus/epicench.html",
+     "title": "Epictetus, The Enchiridion, 1 (tr. Carter)",
+     "title_zh": "愛比克泰德《手冊》第一節（Carter 英譯，中譯自譯）"
+    },
+    {
+     "url": "https://www.gutenberg.org/ebooks/10615",
+     "title": "John Locke, An Essay Concerning Human Understanding, Book II, chapter 21",
+     "title_zh": "洛克《人類理解論》卷二第二十一章（中譯自譯）"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/freewill/",
+     "title": "Stanford Encyclopedia of Philosophy: Free Will",
+     "title_zh": "史丹福哲學百科：自由意志"
+    }
+   ]
+  },
+  {
+   "id": "are-you-free-stone",
+   "url": "https://openmetaphysics.dawnstudio.app/are-you-free#stone",
+   "group": {
+    "en": "Hall 6: Are you free?",
+    "zh": "第六殿：你自由嗎？"
+   },
+   "title": {
+    "en": "Does the stone think it is free?",
+    "zh": "石頭會以為自己自由嗎？"
+   },
+   "label": "open",
+   "labels": [
+    {
+     "id": "text",
+     "en": "What the text says",
+     "zh": "原文所載",
+     "claims": 3
+    },
+    {
+     "id": "agreed",
+     "en": "Widely agreed",
+     "zh": "普遍共識",
+     "claims": 1
+    },
+    {
+     "id": "open",
+     "en": "Open question",
+     "zh": "未有定論",
+     "claims": 1
+    }
+   ],
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://archive.org/details/chiefworksofbene02spin",
+     "title": "Spinoza, letter LXII in The Chief Works, vol. 2 (tr. Elwes)",
+     "title_zh": "斯賓諾莎書信第六十二封，《The Chief Works》第二冊（Elwes 英譯，中譯自譯）"
+    },
+    {
+     "url": "https://www.gutenberg.org/ebooks/3800",
+     "title": "Spinoza, Ethics, Part I, definition VII (tr. Elwes)",
+     "title_zh": "斯賓諾莎《倫理學》第一部分定義七（Elwes 英譯，中譯自譯）"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/determinism-causal/",
+     "title": "Stanford Encyclopedia of Philosophy: Causal Determinism",
+     "title_zh": "史丹福哲學百科：因果決定論"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/incompatibilism-arguments/",
+     "title": "Peter van Inwagen, quoted in the Stanford Encyclopedia of Philosophy: Arguments for Incompatibilism",
+     "title_zh": "Peter van Inwagen，引自史丹福哲學百科：不相容論的論證（中譯自譯）"
+    }
+   ]
+  },
+  {
+   "id": "are-you-free-otherwise",
+   "url": "https://openmetaphysics.dawnstudio.app/are-you-free#otherwise",
+   "group": {
+    "en": "Hall 6: Are you free?",
+    "zh": "第六殿：你自由嗎？"
+   },
+   "title": {
+    "en": "Could you have done otherwise?",
+    "zh": "你當時能夠不這樣做嗎？"
+   },
+   "label": "open",
+   "labels": [
+    {
+     "id": "text",
+     "en": "What the text says",
+     "zh": "原文所載",
+     "claims": 2
+    },
+    {
+     "id": "agreed",
+     "en": "Widely agreed",
+     "zh": "普遍共識",
+     "claims": 1
+    },
+    {
+     "id": "open",
+     "en": "Open question",
+     "zh": "未有定論",
+     "claims": 1
+    },
+    {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀",
+     "claims": 1
+    }
+   ],
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.gutenberg.org/ebooks/9662",
+     "title": "David Hume, An Enquiry Concerning Human Understanding (1748), section VIII",
+     "title_zh": "休謨《人類理解研究》（1748）第八章（中譯自譯）"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/compatibilism/",
+     "title": "Stanford Encyclopedia of Philosophy: Compatibilism",
+     "title_zh": "史丹福哲學百科：相容論"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/alternative-possibilities/",
+     "title": "Stanford Encyclopedia of Philosophy: Moral Responsibility and the Principle of Alternative Possibilities",
+     "title_zh": "史丹福哲學百科：道德責任與另有可能原則"
+    }
+   ]
+  },
+  {
+   "id": "are-you-free-wheel",
+   "url": "https://openmetaphysics.dawnstudio.app/are-you-free#wheel",
+   "group": {
+    "en": "Hall 6: Are you free?",
+    "zh": "第六殿：你自由嗎？"
+   },
+   "title": {
+    "en": "Does karma mean that it is all decided?",
+    "zh": "講業力，即是一切早已注定？"
+   },
+   "label": "open",
+   "labels": [
+    {
+     "id": "text",
+     "en": "What the text says",
+     "zh": "原文所載",
+     "claims": 4
+    },
+    {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀",
+     "claims": 1
+    },
+    {
+     "id": "open",
+     "en": "Open question",
+     "zh": "未有定論",
+     "claims": 1
+    }
+   ],
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://suttacentral.net/an3.61/en/sujato",
+     "title": "Numbered Discourses 3.61 (tr. Sujato)",
+     "title_zh": "《增支部》3.61（Sujato 英譯，中譯自譯）"
+    },
+    {
+     "url": "https://suttacentral.net/an6.63/en/sujato",
+     "title": "Numbered Discourses 6.63 (tr. Sujato)",
+     "title_zh": "《增支部》6.63（Sujato 英譯，中譯自譯）"
+    },
+    {
+     "url": "https://suttacentral.net/mn61/en/sujato",
+     "title": "Middle Discourses 61, Advice to Rāhula (tr. Sujato)",
+     "title_zh": "《中部》61，教誡羅睺羅（Sujato 英譯，中譯自譯）"
+    },
+    {
+     "url": "https://www.gutenberg.org/ebooks/1998",
+     "title": "Friedrich Nietzsche, Thus Spake Zarathustra, “The Three Metamorphoses” (tr. Common)",
+     "title_zh": "尼采《查拉圖斯特拉如是說》〈三變〉（Common 英譯，中譯自譯）"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/freewill/",
+     "title": "Stanford Encyclopedia of Philosophy: Free Will",
+     "title_zh": "史丹福哲學百科：自由意志"
+    }
+   ]
+  },
+  {
+   "id": "are-you-free-agent",
+   "url": "https://openmetaphysics.dawnstudio.app/are-you-free#agent",
+   "group": {
+    "en": "Hall 6: Are you free?",
+    "zh": "第六殿：你自由嗎？"
+   },
+   "title": {
+    "en": "The test: is the agent free?",
+    "zh": "試金石：AI agent 自由嗎？"
+   },
+   "label": "open",
+   "labels": [
+    {
+     "id": "text",
+     "en": "What the text says",
+     "zh": "原文所載",
+     "claims": 2
+    },
+    {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀",
+     "claims": 2
+    },
+    {
+     "id": "open",
+     "en": "Open question",
+     "zh": "未有定論",
+     "claims": 1
+    }
+   ],
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.anthropic.com/engineering/building-effective-agents",
+     "title": "Anthropic, Building effective agents (2024)",
+     "title_zh": "Anthropic〈Building effective agents〉（2024）（中譯自譯）"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/moral-responsibility/",
+     "title": "Stanford Encyclopedia of Philosophy: Moral Responsibility",
+     "title_zh": "史丹福哲學百科：道德責任"
+    }
+   ]
+  },
+  {
+   "id": "what-is-truth-saying",
+   "url": "https://openmetaphysics.dawnstudio.app/what-is-truth#saying",
+   "group": {
+    "en": "Hall 7: What is truth?",
+    "zh": "第七殿：真理係乜？"
+   },
+   "title": {
+    "en": "What makes a saying true?",
+    "zh": "一句話憑甚麼為真？"
+   },
+   "label": "open",
+   "labels": [
+    {
+     "id": "text",
+     "en": "What the text says",
+     "zh": "原文所載",
+     "claims": 2
+    },
+    {
+     "id": "agreed",
+     "en": "Widely agreed",
+     "zh": "普遍共識",
+     "claims": 1
+    },
+    {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀",
+     "claims": 1
+    },
+    {
+     "id": "open",
+     "en": "Open question",
+     "zh": "未有定論",
+     "claims": 1
+    }
+   ],
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://classics.mit.edu/Aristotle/metaphysics.4.iv.html",
+     "title": "Aristotle, Metaphysics, Book IV, part 7 (tr. Ross)",
+     "title_zh": "亞里士多德《形而上學》卷四第七章（Ross 英譯，中譯自譯）"
+    },
+    {
+     "url": "https://www.jfsowa.com/logic/tarski.htm",
+     "title": "Alfred Tarski, The Semantic Conception of Truth (1944)",
+     "title_zh": "Alfred Tarski〈The Semantic Conception of Truth〉（1944）（中譯自譯）"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/truth/",
+     "title": "Stanford Encyclopedia of Philosophy: Truth",
+     "title_zh": "史丹福哲學百科：真理"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/liar-paradox/",
+     "title": "Stanford Encyclopedia of Philosophy: Liar Paradox",
+     "title_zh": "史丹福哲學百科：說謊者悖論"
+    }
+   ]
+  },
+  {
+   "id": "what-is-truth-checking",
+   "url": "https://openmetaphysics.dawnstudio.app/what-is-truth#checking",
+   "group": {
+    "en": "Hall 7: What is truth?",
+    "zh": "第七殿：真理係乜？"
+   },
+   "title": {
+    "en": "How do you check?",
+    "zh": "怎樣查證？"
+   },
+   "label": "open",
+   "labels": [
+    {
+     "id": "text",
+     "en": "What the text says",
+     "zh": "原文所載",
+     "claims": 3
+    },
+    {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀",
+     "claims": 1
+    },
+    {
+     "id": "open",
+     "en": "Open question",
+     "zh": "未有定論",
+     "claims": 1
+    }
+   ],
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://zh.wikisource.org/wiki/%E5%A2%A8%E5%AD%90/%E9%9D%9E%E5%91%BD%E4%B8%8A",
+     "title": "Mozi, Against Fatalism I (our translation)",
+     "title_zh": "《墨子．非命上》"
+    },
+    {
+     "url": "https://zh.wikisource.org/wiki/%E5%A2%A8%E5%AD%90/%E6%98%8E%E9%AC%BC%E4%B8%8B",
+     "title": "Mozi, Understanding Ghosts III (our translation)",
+     "title_zh": "《墨子．明鬼下》"
+    },
+    {
+     "url": "https://www.gutenberg.org/ebooks/5116",
+     "title": "William James, Pragmatism (1907), lecture VI",
+     "title_zh": "威廉．詹姆士《實用主義》（1907）第六講（中譯自譯）"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/truth-pragmatic/",
+     "title": "Stanford Encyclopedia of Philosophy: The Pragmatic Theory of Truth",
+     "title_zh": "史丹福哲學百科：實用主義真理論"
+    }
+   ]
+  },
+  {
+   "id": "what-is-truth-knowing",
+   "url": "https://openmetaphysics.dawnstudio.app/what-is-truth#knowing",
+   "group": {
+    "en": "Hall 7: What is truth?",
+    "zh": "第七殿：真理係乜？"
+   },
+   "title": {
+    "en": "When do you know it?",
+    "zh": "何時才算知道？"
+   },
+   "label": "open",
+   "labels": [
+    {
+     "id": "text",
+     "en": "What the text says",
+     "zh": "原文所載",
+     "claims": 3
+    },
+    {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀",
+     "claims": 1
+    },
+    {
+     "id": "open",
+     "en": "Open question",
+     "zh": "未有定論",
+     "claims": 1
+    }
+   ],
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.gutenberg.org/ebooks/1643",
+     "title": "Plato, Meno, 97–98 (tr. Jowett)",
+     "title_zh": "柏拉圖《美諾篇》97–98（Jowett 英譯，中譯自譯）"
+    },
+    {
+     "url": "https://www.ditext.com/gettier/gettier.html",
+     "title": "Edmund Gettier, Is Justified True Belief Knowledge? (1963)",
+     "title_zh": "Edmund Gettier〈Is Justified True Belief Knowledge?〉（1963）（中譯自譯）"
+    },
+    {
+     "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E7%82%BA%E6%94%BF%E7%AC%AC%E4%BA%8C",
+     "title": "Analects 2.17 (our translation)",
+     "title_zh": "《論語．為政》2.17"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/knowledge-analysis/",
+     "title": "Stanford Encyclopedia of Philosophy: The Analysis of Knowledge",
+     "title_zh": "史丹福哲學百科：知識的分析"
+    }
+   ]
+  },
+  {
+   "id": "what-is-truth-two-truths",
+   "url": "https://openmetaphysics.dawnstudio.app/what-is-truth#two-truths",
+   "group": {
+    "en": "Hall 7: What is truth?",
+    "zh": "第七殿：真理係乜？"
+   },
+   "title": {
+    "en": "Can there be two truths?",
+    "zh": "真理可以有兩種嗎？"
+   },
+   "label": "open",
+   "labels": [
+    {
+     "id": "text",
+     "en": "What the text says",
+     "zh": "原文所載",
+     "claims": 3
+    },
+    {
+     "id": "tradition",
+     "en": "What a tradition holds",
+     "zh": "傳統所持",
+     "claims": 1
+    },
+    {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀",
+     "claims": 1
+    },
+    {
+     "id": "open",
+     "en": "Open question",
+     "zh": "未有定論",
+     "claims": 1
+    }
+   ],
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://zh.wikisource.org/wiki/%E4%B8%AD%E8%AB%96_(%E4%BD%9B%E6%95%99)/24",
+     "title": "Nagarjuna, Middle Treatise, chapter 24 (Kumarajiva’s Chinese; our English)",
+     "title_zh": "龍樹《中論》觀四諦品第二十四（鳩摩羅什譯）"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/twotruths-india/",
+     "title": "Stanford Encyclopedia of Philosophy: The Theory of Two Truths in India",
+     "title_zh": "史丹福哲學百科：印度的二諦論"
+    },
+    {
+     "url": "https://zh.wikisource.org/wiki/%E8%8E%8A%E5%AD%90/%E9%BD%8A%E7%89%A9%E8%AB%96",
+     "title": "Zhuangzi, chapter 2 (our translation)",
+     "title_zh": "《莊子．齊物論》"
+    },
+    {
+     "url": "https://plato.stanford.edu/entries/truth/",
+     "title": "Stanford Encyclopedia of Philosophy: Truth",
+     "title_zh": "史丹福哲學百科：真理"
+    }
+   ]
+  },
+  {
+   "id": "what-is-truth-labels",
+   "url": "https://openmetaphysics.dawnstudio.app/what-is-truth#labels",
+   "group": {
+    "en": "Hall 7: What is truth?",
+    "zh": "第七殿：真理係乜？"
+   },
+   "title": {
+    "en": "The test: do our own labels hold?",
+    "zh": "試金石：我們的標籤站得住嗎？"
+   },
+   "label": "open",
+   "labels": [
+    {
+     "id": "dawn",
+     "en": "Dawn's own reading",
+     "zh": "Dawn 自家解讀",
+     "claims": 4
+    },
+    {
+     "id": "text",
+     "en": "What the text says",
+     "zh": "原文所載",
+     "claims": 1
+    },
+    {
+     "id": "open",
+     "en": "Open question",
+     "zh": "未有定論",
+     "claims": 1
+    }
+   ],
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2509.04664",
+     "title": "Kalai, Nachum, Vempala and Zhang, Why Language Models Hallucinate (2025)",
+     "title_zh": "Kalai、Nachum、Vempala、Zhang〈Why Language Models Hallucinate〉（2025）（中譯自譯）"
+    }
+   ]
+  }
+ ]
+}

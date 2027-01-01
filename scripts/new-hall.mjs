@@ -7,6 +7,7 @@
 //     lessons: [{ id, title, claims: [{ label, text, quote?, original?, source? }],
 //                 ask: { question, label, answer } }],
 //     takeaways: [pair, …], next: pair, back?: { href, cta, text } }
+// date is also each lesson's data-checked: the day its sources were last checked. Change it on the page when you check again.
 // The page is the source afterwards: edit it by hand, do not keep the content file.
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -39,7 +40,7 @@ export function buildHall(c, shell) {
   if (!legend) throw new Error('shell has no label guide');
   const main = ['<main class="hall">', el('h1', c.title), el('p', c.intro, ' class="sub"'),
     '<ol class="toc">', ...c.lessons.map((l) => `<li>${el('a', l.title, ` href="#${l.id}"`)}</li>`), '</ol>', legend,
-    ...c.lessons.flatMap((l, i) => [`<section class="lesson" id="${l.id}">`, el('h2', l.title.map((t) => `${i + 1}. ${t}`)),
+    ...c.lessons.flatMap((l, i) => [`<section class="lesson" id="${l.id}" data-checked="${c.date}">`, el('h2', l.title.map((t) => `${i + 1}. ${t}`)),
       ...l.claims.map(claim), ask(l.ask), '</section>']),
     '<section class="lesson" id="next">', el('h2', ['What to take with you', '臨別三句']), '<ol>', ...c.takeaways.map((t) => el('li', t)), '</ol>',
     el('p', c.next),
