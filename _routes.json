@@ -6,9 +6,11 @@
   "exclude": [
     "/",
     "/404",
+    "/are-you-free",
     "/dawn-chrome.json",
     "/favicon.svg",
     "/lang.js",
+    "/og-are-you-free.png",
     "/og-what-exists.png",
     "/og-what-is-a-cause.png",
     "/og-what-is-a-mind.png",

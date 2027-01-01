@@ -10,7 +10,7 @@ const halls = [...new Set([...home.matchAll(/href="\/([a-z][a-z-]*)"/g)].map((m)
 const LABELS = ['text', 'agreed', 'tradition', 'open', 'dawn'];
 const block = (s, re) => s.match(re)?.[0];
 
-test('home links to every open hall', () => assert.deepEqual(halls, ['what-is-real', 'what-exists', 'what-is-a-mind', 'what-is-a-cause', 'what-stays-the-same']));
+test('home links to every open hall', () => assert.deepEqual(halls, ['what-is-real', 'what-exists', 'what-is-a-mind', 'what-is-a-cause', 'what-stays-the-same', 'are-you-free']));
 
 for (const slug of halls) {
   const html = read(slug + '.html');
@@ -98,6 +98,15 @@ test('quotations are word for word', () => {
       'as far as this consciousness can be extended backwards to any past action or thought, so far reaches the identity of that person',
       'Once a versioned package has been released, the contents of that version MUST NOT be modified.',
       'the behavior of the "same" LLM service can change substantially in a relatively short amount of time'],
+    'are-you-free': ['Some things are in our control and others not.',
+      'he is not at liberty not to stay, he has not freedom to be gone',
+      'Such a stone, being conscious merely of its own endeavour and not at all indifferent, would believe itself to be completely free',
+      'But it’s not up to us what went on before we were born, and neither is it up to us what the laws of nature are.',
+      'if we choose to remain at rest, we may; if we choose to move, we also may',
+      'Those who believe that past deeds are the most important thing have no enthusiasm or effort',
+      'It is intention that I call deeds.',
+      'Innocence is the child, and forgetfulness, a new beginning, a game, a self-rolling wheel, a first movement, a holy Yea.',
+      'systems where LLMs dynamically direct their own processes and tool usage, maintaining control over how they accomplish tasks'],
   };
   for (const slug of halls) {
     assert.ok(quotes[slug]?.length, `${slug}: list its quotations here`);
@@ -124,6 +133,14 @@ test('what-is-a-cause: the will and machine reasoning are open questions', () =>
 test('what-stays-the-same: personal identity and the updated assistant are open questions', () => {
   const claims = read('what-stays-the-same.html').split('<div class="claim">');
   for (const q of ['What makes the child and you one person?', 'Is an assistant with a new model under the old name still the same assistant?']) {
+    assert.match(claims.find((x) => x.includes(q)), /lbl lbl-open/);
+  }
+});
+
+// The same for whether you could have done otherwise, and for whether an AI agent is free.
+test('are-you-free: free will and the free agent are open questions', () => {
+  const claims = read('are-you-free.html').split('<div class="claim">');
+  for (const q of ['With exactly the same past, could you have done otherwise?', 'Is such an agent free']) {
     assert.match(claims.find((x) => x.includes(q)), /lbl lbl-open/);
   }
 });
