@@ -6,7 +6,7 @@ AI 時代最被低估、亦最為需要的學科。
 
 線上版本：https://openmetaphysics.dawnstudio.app/
 
-狀態：第一殿「咩係真」、第二殿「咩存在」、第三殿「心係乜」、第四殿「因果係乜」、第五殿「咩冇變」、第六殿「你自由嗎」及第七殿「真理係乜」已開放（2026-12-31），下一步為通往 OpenTeacher、OpenAcademy、OpenStudy 及 OpenBook 的橋樑。
+狀態：第一殿「咩係真」、第二殿「咩存在」、第三殿「心係乜」、第四殿「因果係乜」、第五殿「咩冇變」、第六殿「你自由嗎」及第七殿「真理係乜」已開放（2026-12-31）。首條橋樑已開通（2027-01-01）：各殿每一課均可在 OpenTeacher 反過來教，見 https://openteacher.dawnstudio.app/#path=openmetaphysics 。下一步為通往 OpenAcademy、OpenStudy 及 OpenBook 的橋樑。
 
 第一殿：https://openmetaphysics.dawnstudio.app/what-is-real
 

@@ -70,3 +70,13 @@ test('the generator stops on a page it cannot read whole', () => {
     assert.throws(() => hallLessons(html.replace(cut, to), 'what-is-real', SITE), String(cut));
   }
 });
+
+test('home says which bridge is open and links to it; both READMEs agree', () => {
+  const home = read('index.html');
+  const status = home.match(/<span class="status"[^>]*>([^<]*)</)[1];
+  const link = 'https://openteacher.dawnstudio.app/#path=openmetaphysics';
+  assert.match(status, /OpenTeacher \(2027-01-01\)\. Next: bridges to OpenAcademy, OpenStudy and OpenBook\./);
+  assert.doesNotMatch(status, /roadmap/i);
+  assert.ok(home.includes(`<a class="go" href="${link}"`));
+  for (const r of ['README.md', 'README.en.md']) assert.ok(read(r).includes(link), r);
+});
