@@ -88,14 +88,14 @@ test('the generator stops on a page it cannot read whole', () => {
 test('home says which bridge is open and links to it; both READMEs agree', () => {
   const home = read('index.html');
   const status = home.match(/<span class="status"[^>]*>([^<]*)</)[1];
-  const links = ['https://openteacher.dawnstudio.app/#path=openmetaphysics', 'https://openacademy.dawnstudio.app/learn/metaphysics', 'https://openbook.dawnstudio.app/the-secret#halls'];
-  assert.match(status, /OpenTeacher, .*OpenAcademy, .*OpenBook \(2027-01-01\)\. Next: a door to these halls in OpenSchool\./);
+  const links = ['https://openteacher.dawnstudio.app/#path=openmetaphysics', 'https://openacademy.dawnstudio.app/learn/metaphysics', 'https://openbook.dawnstudio.app/the-secret#halls', 'https://openschool.dawnstudio.app/#shelf'];
+  assert.match(status, /OpenTeacher, .*OpenAcademy, .*OpenBook\. There is a door to these halls in OpenSchool \(2027-01-01\)\. Next: more of these questions in OpenBook, when its second book is out\./);
   assert.doesNotMatch(status, /roadmap/i);
   for (const link of links) assert.ok(home.includes(`<a class="go" href="${link}"`), link);
   for (const r of ['README.md', 'README.en.md']) for (const link of links) assert.ok(read(r).includes(link), `${r}: ${link}`);
 });
 
-test('OpenStudy, which does not exist, is promised nowhere; OpenSchool is the stated next step', () => {
+test('OpenStudy, which does not exist, is promised nowhere; the OpenSchool door is open, not a plan', () => {
   const home = read('index.html');
   const status = home.match(/<span class="status"[\s\S]*?<\/span>/)[0];
   const roadmap = home.slice(home.indexOf('<h2 id="roadmap"'), home.indexOf('</main>'));
@@ -104,6 +104,7 @@ test('OpenStudy, which does not exist, is promised nowhere; OpenSchool is the st
   for (const [where, text] of Object.entries(places)) {
     assert.doesNotMatch(text, /OpenStudy/, where);
     assert.match(text, /OpenSchool/, where);
+    assert.doesNotMatch(text, /Next(?: is|:) a door|door in OpenSchool is next|does not list this one|下一步[^。]*OpenSchool/, where);
   }
 });
 

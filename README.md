@@ -6,7 +6,7 @@ AI 時代最被低估、亦最為需要的學科。
 
 線上版本：https://openmetaphysics.dawnstudio.app/
 
-狀態：第一殿「咩係真」、第二殿「咩存在」、第三殿「心係乜」、第四殿「因果係乜」、第五殿「咩冇變」、第六殿「你自由嗎」及第七殿「真理係乜」已開放（2026-12-31）。三條橋樑已開通（2027-01-01）：各殿每一課均可在 OpenTeacher 反過來教，見 https://openteacher.dawnstudio.app/#path=openmetaphysics ；各課問題則在 OpenAcademy 隔一段漸長時間再問，見 https://openacademy.dawnstudio.app/learn/metaphysics ；另有三課與 OpenBook 一本書的說法互相連結，見 https://openbook.dawnstudio.app/the-secret#halls 。下一步為在 OpenSchool 開一道通往各殿的門，見 https://openschool.dawnstudio.app/ 。
+狀態：第一殿「咩係真」、第二殿「咩存在」、第三殿「心係乜」、第四殿「因果係乜」、第五殿「咩冇變」、第六殿「你自由嗎」及第七殿「真理係乜」已開放（2026-12-31）。三條橋樑已開通（2027-01-01）：各殿每一課均可在 OpenTeacher 反過來教，見 https://openteacher.dawnstudio.app/#path=openmetaphysics ；各課問題則在 OpenAcademy 隔一段漸長時間再問，見 https://openacademy.dawnstudio.app/learn/metaphysics ；另有三課與 OpenBook 一本書的說法互相連結，見 https://openbook.dawnstudio.app/the-secret#halls 。Dawn 各學堂的正門 OpenSchool，書架上亦有一道門通往各殿，見 https://openschool.dawnstudio.app/#shelf 。下一步：OpenBook 第二本書上線後，在書中重遇更多問題。
 
 第一殿：https://openmetaphysics.dawnstudio.app/what-is-real
 
